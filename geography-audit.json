@@ -1,19 +1,20 @@
 [
   {
-    "slug": "absolute-change-co2",
-    "title": "Year-on-year change in CO₂ emissions",
-    "url": "https://ourworldindata.org/grapher/absolute-change-co2",
+    "slug": "above-ground-biomass-in-forest-per-hectare",
+    "title": "Above-ground forest biomass",
+    "url": "https://ourworldindata.org/grapher/above-ground-biomass-in-forest-per-hectare",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Annual CO₂ emissions growth (abs)"
+      "Above-ground biomass in forest (tonnes per hectare)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 23569,
-      "geographic-region": 3176,
-      "statistical-aggregate": 1293
+      "iso3-country-or-territory": 1228,
+      "geographic-region": 90,
+      "other-geographic-code": 6,
+      "statistical-aggregate": 18
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -30,6 +31,10 @@
           "code": "DZA"
         },
         {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
           "entity": "Andorra",
           "code": "AND"
         },
@@ -42,76 +47,58 @@
           "code": "AIA"
         },
         {
-          "entity": "Antarctica",
-          "code": "ATA"
-        },
-        {
           "entity": "Antigua and Barbuda",
           "code": "ATG"
         }
       ],
       "geographic-region": [
         {
-          "entity": "Africa",
-          "code": "OWID_AFR"
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
         },
         {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Asia (excl. China and India)",
-          "code": ""
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
         },
         {
           "entity": "Central African Republic",
           "code": "CAF"
         },
         {
-          "entity": "Europe",
-          "code": "OWID_EUR"
+          "entity": "Central and Southern Asia (UN SDG)",
+          "code": "UNSDG_CSA"
         },
         {
-          "entity": "Europe (excl. EU-27)",
-          "code": ""
+          "entity": "Eastern and South-Eastern Asia (UN SDG)",
+          "code": "UNSDG_ESEA"
         },
         {
-          "entity": "Europe (excl. EU-28)",
-          "code": ""
+          "entity": "Europe (UN)",
+          "code": "UN_EUR"
         },
         {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
+          "entity": "Europe and Northern America (UN SDG)",
+          "code": "UNSDG_ENA"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UN SDG)",
+          "code": "UNSDG_LAC"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Australia and New Zealand (UN SDG)",
+          "code": "UNSDG_ANZ"
         }
       ],
       "statistical-aggregate": [
         {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "International aviation",
+          "entity": "Least Developed Countries (LDCs)",
           "code": ""
         },
         {
-          "entity": "International shipping",
+          "entity": "Small Island Developing States (SIDS)",
           "code": ""
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
         },
         {
           "entity": "World",
@@ -127,15 +114,15 @@
     ]
   },
   {
-    "slug": "age-dependency-ratio-young-of-working-age-population",
-    "title": "Youth dependency ratio",
-    "url": "https://ourworldindata.org/grapher/age-dependency-ratio-young-of-working-age-population",
+    "slug": "age-dependency-ratio-old",
+    "title": "Old-age dependency ratio",
+    "url": "https://ourworldindata.org/grapher/age-dependency-ratio-old",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Age dependency ratio, young (% of working-age population)"
+      "Age dependency ratio, old (% of working-age population)"
     ],
     "entity_counts": {
       "iso3-country-or-territory": 17316,
@@ -273,20 +260,21 @@
     ]
   },
   {
-    "slug": "air-transport-freight-ton-km",
-    "title": "Tonne-kilometers of air freight",
-    "url": "https://ourworldindata.org/grapher/air-transport-freight-ton-km",
+    "slug": "air-passengers-carried",
+    "title": "Air passengers",
+    "url": "https://ourworldindata.org/grapher/air-passengers-carried",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Air transport, freight (million ton-km)"
+      "Air transport, passengers carried",
+      "World region according to OWID"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 7437,
-      "geographic-region": 482,
-      "statistical-aggregate": 254
+      "iso3-country-or-territory": 7843,
+      "geographic-region": 493,
+      "statistical-aggregate": 257
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -388,21 +376,714 @@
     ]
   },
   {
-    "slug": "annual-co2-oil",
-    "title": "Annual CO₂ emissions from oil",
-    "url": "https://ourworldindata.org/grapher/annual-co2-oil",
+    "slug": "annual-deforestation",
+    "title": "Annual deforestation",
+    "url": "https://ourworldindata.org/grapher/annual-deforestation",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Annual CO₂ emissions from oil"
+      "Deforestation"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 22075,
-      "geographic-region": 2866,
-      "statistical-aggregate": 1090,
-      "entity-without-code": 1
+      "geographic-region": 40,
+      "iso3-country-or-territory": 640,
+      "statistical-aggregate": 25
+    },
+    "entity_examples": {
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "North America",
+          "code": "OWID_NAM"
+        },
+        {
+          "entity": "Oceania",
+          "code": "OWID_OCE"
+        },
+        {
+          "entity": "South America",
+          "code": "OWID_SAM"
+        }
+      ],
+      "iso3-country-or-territory": [
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        },
+        {
+          "entity": "Azerbaijan",
+          "code": "AZE"
+        },
+        {
+          "entity": "Bahrain",
+          "code": "BHR"
+        },
+        {
+          "entity": "Bangladesh",
+          "code": "BGD"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "aquaculture-farmed-fish-production",
+    "title": "Aquaculture production",
+    "url": "https://ourworldindata.org/grapher/aquaculture-farmed-fish-production",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Aquaculture production (metric tons)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 12719,
+      "geographic-region": 650,
+      "statistical-aggregate": 388
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "East Asia and Pacific (WB)",
+          "code": "WB_EAP"
+        },
+        {
+          "entity": "Europe and Central Asia (WB)",
+          "code": "WB_ECA"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and Caribbean (WB)",
+          "code": "WB_LAC"
+        },
+        {
+          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
+          "code": "WB_MENAP"
+        },
+        {
+          "entity": "North America (WB)",
+          "code": "WB_NA"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Channel Islands",
+          "code": "OWID_CIS"
+        },
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "banning-of-chick-culling",
+    "title": "Which countries have banned chick culling?",
+    "url": "https://ourworldindata.org/grapher/banning-of-chick-culling",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Banning of chick culling"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 244,
+      "geographic-region": 2,
+      "other-geographic-code": 1,
+      "statistical-aggregate": 1
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Aland Islands",
+          "code": "ALA"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Anguilla",
+          "code": "AIA"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Gaza Strip",
+          "code": "PS_GZA"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "budget-to-manage-invasive-alien-species",
+    "title": "Countries have a budget for invasive alien species management",
+    "url": "https://ourworldindata.org/grapher/budget-to-manage-invasive-alien-species",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Countries with an allocation from the national budget to manage the threat of invasive alien species (1 = YES, 0 = NO)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 349,
+      "geographic-region": 5
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions."
+    ]
+  },
+  {
+    "slug": "cereal-yield",
+    "title": "Cereal yields",
+    "url": "https://ourworldindata.org/grapher/cereal-yield",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Cereals - Yield (tonnes per hectare)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 10375,
+      "geographic-region": 1889,
+      "other-geographic-code": 290,
+      "entity-without-code": 103,
+      "statistical-aggregate": 767,
+      "income-group": 64
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Africa (FAO)",
+          "code": "FAO_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "Asia (FAO)",
+          "code": "FAO_ASI"
+        },
+        {
+          "entity": "Caribbean (FAO)",
+          "code": "FAO_CAR"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Central Asia (FAO)",
+          "code": "FAO_CAS"
+        },
+        {
+          "entity": "Eastern Africa (FAO)",
+          "code": "FAO_EAF"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Americas (FAO)",
+          "code": "FAO_AME"
+        },
+        {
+          "entity": "Australia and New Zealand (FAO)",
+          "code": "FAO_ANZ"
+        },
+        {
+          "entity": "Central America (FAO)",
+          "code": "FAO_CAM"
+        },
+        {
+          "entity": "Melanesia (FAO)",
+          "code": "FAO_MEL"
+        },
+        {
+          "entity": "Micronesia (FAO)",
+          "code": "FAO_MIC"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Belgium-Luxembourg (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "China (FAO)",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Czechoslovakia",
+          "code": "OWID_CZS"
+        },
+        {
+          "entity": "Ethiopia (former)",
+          "code": "OWID_ERE"
+        },
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Land Locked Developing Countries (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "Least Developed Countries (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Net Food Importing Developing Countries (FAO)",
+          "code": ""
+        }
+      ],
+      "income-group": [
+        {
+          "entity": "Low Income Food Deficit Countries (FAO)",
+          "code": ""
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains income-group aggregates.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "child-mortality-around-the-world",
+    "title": "Child mortality rate",
+    "url": "https://ourworldindata.org/grapher/child-mortality-around-the-world",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Child mortality rate"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 17316,
+      "geographic-region": 592,
+      "statistical-aggregate": 592,
+      "entity-without-code": 222
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Anguilla",
+          "code": "AIA"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
+        },
+        {
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Europe (UN)",
+          "code": "UN_EUR"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UN)",
+          "code": "UN_LAC"
+        },
+        {
+          "entity": "Northern America (UN)",
+          "code": "UN_NAM"
+        },
+        {
+          "entity": "Oceania (UN)",
+          "code": "UN_OCE"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        },
+        {
+          "entity": "Least developed countries",
+          "code": ""
+        },
+        {
+          "entity": "Less developed regions, excluding least developed countries",
+          "code": ""
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Less developed regions",
+          "code": ""
+        },
+        {
+          "entity": "Less developed regions, excluding China",
+          "code": ""
+        },
+        {
+          "entity": "More developed regions",
+          "code": ""
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "co2-land-use",
+    "title": "Annual CO₂ emissions from land-use change",
+    "url": "https://ourworldindata.org/grapher/co2-land-use",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Annual CO₂ emissions from land-use change"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 34320,
+      "geographic-region": 2464,
+      "statistical-aggregate": 880
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -427,16 +1108,16 @@
           "code": "AGO"
         },
         {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antarctica",
-          "code": "ATA"
-        },
-        {
           "entity": "Antigua and Barbuda",
           "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
         }
       ],
       "geographic-region": [
@@ -479,18 +1160,6 @@
           "code": "OWID_HIC"
         },
         {
-          "entity": "International aviation",
-          "code": ""
-        },
-        {
-          "entity": "International shipping",
-          "code": ""
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
           "entity": "Low-income countries",
           "code": "OWID_LIC"
         },
@@ -506,12 +1175,6 @@
           "entity": "World",
           "code": "OWID_WRL"
         }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Kuwaiti Oil Fires (GCP)",
-          "code": ""
-        }
       ]
     },
     "has_latitude_longitude": false,
@@ -522,20 +1185,21 @@
     ]
   },
   {
-    "slug": "antibiotic-usage-in-livestock",
-    "title": "Antibiotic usage in livestock per kilogram of meat",
-    "url": "https://ourworldindata.org/grapher/antibiotic-usage-in-livestock",
+    "slug": "countries-to-montreal-protocol-and-vienna-convention",
+    "title": "Countries subscribed to the Montreal Protocol",
+    "url": "https://ourworldindata.org/grapher/countries-to-montreal-protocol-and-vienna-convention",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Antimicrobial usage in livestock (mg per population corrected units)"
+      "Vienna Convention and Montreal Protocol (Parties Subscribing each Year)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 189,
-      "geographic-region": 2,
-      "statistical-aggregate": 1
+      "iso3-country-or-territory": 7372,
+      "geographic-region": 836,
+      "entity-without-code": 228,
+      "statistical-aggregate": 38
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -552,6 +1216,10 @@
           "code": "DZA"
         },
         {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
           "entity": "Angola",
           "code": "AGO"
         },
@@ -566,6 +1234,127 @@
         {
           "entity": "Armenia",
           "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia + Pacific",
+          "code": ""
+        },
+        {
+          "entity": "Caribbean",
+          "code": ""
+        },
+        {
+          "entity": "Central Africa",
+          "code": ""
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Central Asia",
+          "code": ""
+        },
+        {
+          "entity": "Central Europe",
+          "code": ""
+        },
+        {
+          "entity": "Eastern Africa",
+          "code": ""
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Arabian Peninsula",
+          "code": ""
+        },
+        {
+          "entity": "Australia + New Zealand",
+          "code": ""
+        },
+        {
+          "entity": "Mashriq",
+          "code": ""
+        },
+        {
+          "entity": "Meso America",
+          "code": ""
+        },
+        {
+          "entity": "South Pacific",
+          "code": ""
+        },
+        {
+          "entity": "Western Indian Ocean",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "covid-contact-tracing",
+    "title": "Which countries do COVID-19 contact tracing?",
+    "url": "https://ourworldindata.org/grapher/covid-contact-tracing",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Day",
+      "Contact tracing"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 199472,
+      "geographic-region": 2192,
+      "statistical-aggregate": 1096
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Aruba",
+          "code": "ABW"
         },
         {
           "entity": "Australia",
@@ -584,8 +1373,8 @@
       ],
       "statistical-aggregate": [
         {
-          "entity": "Sudan (former)",
-          "code": "OWID_SDN"
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
         }
       ]
     },
@@ -597,53 +1386,72 @@
     ]
   },
   {
-    "slug": "average-hourly-earnings",
-    "title": "Average hourly earnings of employees",
-    "url": "https://ourworldindata.org/grapher/average-hourly-earnings",
+    "slug": "current-covid-patients-icu",
+    "title": "Number of COVID-19 patients in intensive care (ICU)",
+    "url": "https://ourworldindata.org/grapher/current-covid-patients-icu",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
-      "Year",
-      "Average hourly earnings of employees - Total"
+      "Day",
+      "Current number of COVID-19 patients in ICU"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 1031,
-      "geographic-region": 16
+      "iso3-country-or-territory": 33952,
+      "entity-without-code": 4291,
+      "geographic-region": 873
     },
     "entity_examples": {
       "iso3-country-or-territory": [
         {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
+          "entity": "Algeria",
+          "code": "DZA"
         },
         {
           "entity": "Argentina",
           "code": "ARG"
         },
         {
-          "entity": "Armenia",
-          "code": "ARM"
+          "entity": "Australia",
+          "code": "AUS"
         },
         {
           "entity": "Austria",
           "code": "AUT"
         },
         {
-          "entity": "Bahamas",
-          "code": "BHS"
+          "entity": "Belgium",
+          "code": "BEL"
+        },
+        {
+          "entity": "Bolivia",
+          "code": "BOL"
+        },
+        {
+          "entity": "Bulgaria",
+          "code": "BGR"
+        },
+        {
+          "entity": "Canada",
+          "code": "CAN"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "England",
+          "code": ""
+        },
+        {
+          "entity": "Northern Ireland",
+          "code": ""
+        },
+        {
+          "entity": "Scotland",
+          "code": ""
+        },
+        {
+          "entity": "Wales",
+          "code": ""
         }
       ],
       "geographic-region": [
@@ -660,217 +1468,9 @@
     ]
   },
   {
-    "slug": "biweekly-covid-deaths-per-million-people",
-    "title": "Biweekly confirmed COVID-19 deaths per million people",
-    "url": "https://ourworldindata.org/grapher/biweekly-covid-deaths-per-million-people",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Day",
-      "Biweekly deaths per million people"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 568776,
-      "geographic-region": 24890,
-      "statistical-aggregate": 22401
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Asia excl. China",
-          "code": ""
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
-        },
-        {
-          "entity": "North America",
-          "code": "OWID_NAM"
-        },
-        {
-          "entity": "Oceania",
-          "code": "OWID_OCE"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        },
-        {
-          "entity": "World excl. China",
-          "code": ""
-        },
-        {
-          "entity": "World excl. China and South Korea",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "carbon-tax-trading-coverage",
-    "title": "Share of CO₂ emissions covered by a carbon price",
-    "url": "https://ourworldindata.org/grapher/carbon-tax-trading-coverage",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Covered by a carbon tax or an emissions trading system",
-      "Covered by a carbon tax",
-      "Covered by an emissions trading system"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 7326,
-      "geographic-region": 74,
-      "statistical-aggregate": 74
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "child-deaths-from-malaria-number",
-    "title": "Number of child deaths from malaria",
-    "url": "https://ourworldindata.org/grapher/child-deaths-from-malaria-number",
+    "slug": "death-rate-from-opioid-use",
+    "title": "Opioid use disorder death rate",
+    "url": "https://ourworldindata.org/grapher/death-rate-from-opioid-use",
     "status": "download-failed",
     "columns": [],
     "entity_counts": {},
@@ -881,550 +1481,17 @@
     "error": "HTTP Error 403: Forbidden"
   },
   {
-    "slug": "china-imports-as-share-of-gdp",
-    "title": "Value of imports from China as a share of GDP",
-    "url": "https://ourworldindata.org/grapher/china-imports-as-share-of-gdp",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Imports from China"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 9410,
-      "geographic-region": 82,
-      "statistical-aggregate": 18
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        }
-      ]
-    },
+    "slug": "death-rates-from-drug-use-disorders",
+    "title": "Drug use disorder death rate",
+    "url": "https://ourworldindata.org/grapher/death-rates-from-drug-use-disorders",
+    "status": "download-failed",
+    "columns": [],
+    "entity_counts": {},
+    "entity_examples": {},
     "has_latitude_longitude": false,
     "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "consumer-price-index",
-    "title": "Consumer price index",
-    "url": "https://ourworldindata.org/grapher/consumer-price-index",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Consumer price index (2010 = 100)"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 9126,
-      "geographic-region": 112,
-      "statistical-aggregate": 24
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "countrys-top-destination-for-exports-of-goods",
-    "title": "Country's top destination for exports of goods",
-    "url": "https://ourworldindata.org/grapher/countrys-top-destination-for-exports-of-goods",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Top export partner"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 11802,
-      "geographic-region": 93,
-      "statistical-aggregate": 136
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Czechoslovakia",
-          "code": "OWID_CZS"
-        },
-        {
-          "entity": "East Germany",
-          "code": "OWID_GDR"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Serbia and Montenegro",
-          "code": "OWID_SRM"
-        },
-        {
-          "entity": "USSR",
-          "code": "OWID_USS"
-        },
-        {
-          "entity": "Yemen Arab Republic",
-          "code": "OWID_YAR"
-        },
-        {
-          "entity": "Yugoslavia",
-          "code": "OWID_YGS"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "cumulative-excess-mortality-p-scores-projected-baseline",
-    "title": "Excess mortality: Cumulative deaths from all causes compared to projection based on previous years",
-    "url": "https://ourworldindata.org/grapher/cumulative-excess-mortality-p-scores-projected-baseline",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Day",
-      "Excess mortality cumulative P-scores, projected baseline, all ages"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 13635,
-      "statistical-aggregate": 82,
-      "geographic-region": 209
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Transnistria",
-          "code": "OWID_TRS"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "death-rate-from-cardiovascular-disease-age-standardized-ghe",
-    "title": "Death rate from cardiovascular diseases",
-    "url": "https://ourworldindata.org/grapher/death-rate-from-cardiovascular-disease-age-standardized-ghe",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Age-standardized death rate from cardiovascular diseases among both sexes"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 4224,
-      "geographic-region": 176,
-      "statistical-aggregate": 22
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "North America",
-          "code": "OWID_NAM"
-        },
-        {
-          "entity": "Oceania",
-          "code": "OWID_OCE"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        },
-        {
-          "entity": "South America",
-          "code": "OWID_SAM"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "death-rate-in-armed-conflicts",
-    "title": "Death rate in armed conflicts based on where they occurred",
-    "url": "https://ourworldindata.org/grapher/death-rate-in-armed-conflicts",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Death rate in ongoing conflicts (best estimate) - Conflict type: all",
-      "World region according to OWID"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 7215,
-      "geographic-region": 222,
-      "other-geographic-code": 37,
-      "statistical-aggregate": 87
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa (UCDP)",
-          "code": "UCDP_AFR"
-        },
-        {
-          "entity": "Asia and Oceania (UCDP)",
-          "code": "UCDP_ASO"
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe (UCDP)",
-          "code": "UCDP_EUR"
-        },
-        {
-          "entity": "Middle East (UCDP)",
-          "code": "UCDP_MEA"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "other-geographic-code": [
-        {
-          "entity": "Americas (UCDP)",
-          "code": "UCDP_AME"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Czechoslovakia",
-          "code": "OWID_CZS"
-        },
-        {
-          "entity": "East Germany",
-          "code": "OWID_GDR"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "West Germany",
-          "code": "OWID_GFR"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        },
-        {
-          "entity": "Yemen People's Republic",
-          "code": "OWID_YPR"
-        },
-        {
-          "entity": "Yugoslavia",
-          "code": "OWID_YGS"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
+    "notes": [],
+    "error": "HTTP Error 403: Forbidden"
   },
   {
     "slug": "decadal-temperature-anomaly",
@@ -1565,143 +1632,79 @@
     ]
   },
   {
-    "slug": "domestic-material-consumption-per-capita",
-    "title": "Domestic material consumption per capita",
-    "url": "https://ourworldindata.org/grapher/domestic-material-consumption-per-capita",
-    "status": "contains-regional-entities",
+    "slug": "disaster-risk-reduction-progress",
+    "title": "Disaster risk reduction progress score",
+    "url": "https://ourworldindata.org/grapher/disaster-risk-reduction-progress",
+    "status": "country-or-territory-data",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Domestic material consumption per capita, by type of raw material (tonnes) - Total or no breakdown"
+      "Disaster risk reduction progress score (1-5 scale; 5=best)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 5692,
-      "geographic-region": 375,
-      "other-geographic-code": 25,
-      "statistical-aggregate": 75
+      "iso3-country-or-territory": 83
     },
     "entity_examples": {
       "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
         {
           "entity": "Algeria",
           "code": "DZA"
         },
         {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
           "entity": "Antigua and Barbuda",
           "code": "ATG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa (UN)",
-          "code": "UN_AFR"
         },
         {
-          "entity": "Asia (UN)",
-          "code": "UN_ASI"
+          "entity": "Argentina",
+          "code": "ARG"
         },
         {
-          "entity": "Central African Republic",
-          "code": "CAF"
+          "entity": "Armenia",
+          "code": "ARM"
         },
         {
-          "entity": "Central and Southern Asia (UN SDG)",
-          "code": "UNSDG_CSA"
+          "entity": "Australia",
+          "code": "AUS"
         },
         {
-          "entity": "Eastern and South-Eastern Asia (UN SDG)",
-          "code": "UNSDG_ESEA"
+          "entity": "Bangladesh",
+          "code": "BGD"
         },
         {
-          "entity": "Europe (UN)",
-          "code": "UN_EUR"
+          "entity": "Barbados",
+          "code": "BRB"
         },
         {
-          "entity": "Europe and Northern America (UN SDG)",
-          "code": "UNSDG_ENA"
-        },
-        {
-          "entity": "Latin America and the Caribbean (UN SDG)",
-          "code": "UNSDG_LAC"
-        }
-      ],
-      "other-geographic-code": [
-        {
-          "entity": "Australia and New Zealand (UN SDG)",
-          "code": "UNSDG_ANZ"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Least Developed Countries (LDCs)",
-          "code": ""
-        },
-        {
-          "entity": "Small Island Developing States (SIDS)",
-          "code": ""
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
+          "entity": "Bolivia",
+          "code": "BOL"
         }
       ]
     },
     "has_latitude_longitude": false,
     "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
+    "notes": []
   },
   {
-    "slug": "endemic-mammal-species-by-country",
-    "title": "Endemic mammal species",
-    "url": "https://ourworldindata.org/grapher/endemic-mammal-species-by-country",
+    "slug": "employment-discrimination-lgbt-equaldex",
+    "title": "Employment discrimination based on sexual orientation or gender identity",
+    "url": "https://ourworldindata.org/grapher/employment-discrimination-lgbt-equaldex",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Endemic mammal species"
+      "LGBT+ employment discrimination"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 247,
-      "geographic-region": 2
+      "iso3-country-or-territory": 1896,
+      "geographic-region": 33
     },
     "entity_examples": {
       "iso3-country-or-territory": [
         {
           "entity": "Afghanistan",
           "code": "AFG"
-        },
-        {
-          "entity": "Aland Islands",
-          "code": "ALA"
         },
         {
           "entity": "Albania",
@@ -1712,10 +1715,6 @@
           "code": "DZA"
         },
         {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
           "entity": "Andorra",
           "code": "AND"
         },
@@ -1724,8 +1723,16 @@
           "code": "AGO"
         },
         {
-          "entity": "Anguilla",
-          "code": "AIA"
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
         }
       ],
       "geographic-region": [
@@ -1746,140 +1753,22 @@
     ]
   },
   {
-    "slug": "female-genital-mutilation-prevalence",
-    "title": "Share of women who have undergone female genital mutilation",
-    "url": "https://ourworldindata.org/grapher/female-genital-mutilation-prevalence",
+    "slug": "executive-corruption-index",
+    "title": "Executive Corruption Index",
+    "url": "https://ourworldindata.org/grapher/executive-corruption-index",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Female genital mutilation prevalence (%)",
+      "Executive Corruption Index",
       "World region according to OWID"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 89,
-      "geographic-region": 2
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Benin",
-          "code": "BEN"
-        },
-        {
-          "entity": "Burkina Faso",
-          "code": "BFA"
-        },
-        {
-          "entity": "Cameroon",
-          "code": "CMR"
-        },
-        {
-          "entity": "Chad",
-          "code": "TCD"
-        },
-        {
-          "entity": "Cote d'Ivoire",
-          "code": "CIV"
-        },
-        {
-          "entity": "Djibouti",
-          "code": "DJI"
-        },
-        {
-          "entity": "Egypt",
-          "code": "EGY"
-        },
-        {
-          "entity": "Eritrea",
-          "code": "ERI"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "foreign-aid-given-to-least-developed-countries-as-a-share-of-donors-national-income",
-    "title": "Foreign aid given to least-developed countries as a share of donor's national income",
-    "url": "https://ourworldindata.org/grapher/foreign-aid-given-to-least-developed-countries-as-a-share-of-donors-national-income",
-    "status": "country-or-territory-data",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Net ODA to LDCs"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 996
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Azerbaijan",
-          "code": "AZE"
-        },
-        {
-          "entity": "Belgium",
-          "code": "BEL"
-        },
-        {
-          "entity": "Bulgaria",
-          "code": "BGR"
-        },
-        {
-          "entity": "Canada",
-          "code": "CAN"
-        },
-        {
-          "entity": "Croatia",
-          "code": "HRV"
-        },
-        {
-          "entity": "Cyprus",
-          "code": "CYP"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": []
-  },
-  {
-    "slug": "freedom-of-expression-index",
-    "title": "Freedom of Expression Index",
-    "url": "https://ourworldindata.org/grapher/freedom-of-expression-index",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Freedom of expression index",
-      "World region according to OWID"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 29813,
-      "geographic-region": 2438,
-      "entity-without-code": 1381,
-      "statistical-aggregate": 1219
+      "iso3-country-or-territory": 25256,
+      "geographic-region": 1742,
+      "entity-without-code": 1262,
+      "statistical-aggregate": 645
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -1968,19 +1857,19 @@
           "code": ""
         },
         {
-          "entity": "Hamburg",
-          "code": ""
-        },
-        {
           "entity": "Hanover",
           "code": ""
         },
         {
-          "entity": "Hesse Electoral",
+          "entity": "Hesse Grand Ducal",
           "code": ""
         },
         {
-          "entity": "Hesse Grand Ducal",
+          "entity": "Mecklenburg Schwerin",
+          "code": ""
+        },
+        {
+          "entity": "Modena",
           "code": ""
         }
       ],
@@ -2010,12 +1899,12 @@
           "code": "OWID_GFR"
         },
         {
-          "entity": "World",
-          "code": "OWID_WRL"
+          "entity": "Yemen Arab Republic",
+          "code": "OWID_YAR"
         },
         {
-          "entity": "World (population-weighted)",
-          "code": ""
+          "entity": "Yemen People's Republic",
+          "code": "OWID_YPR"
         }
       ]
     },
@@ -2027,19 +1916,808 @@
     ]
   },
   {
-    "slug": "gender-ratios-for-mean-years-of-schooling",
-    "title": "Average years of schooling, adjusted gender parity index",
-    "url": "https://ourworldindata.org/grapher/gender-ratios-for-mean-years-of-schooling",
+    "slug": "fish-species-threatened",
+    "title": "Threatened fish species",
+    "url": "https://ourworldindata.org/grapher/fish-species-threatened",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Average years of schooling, adjusted gender parity index"
+      "Fish species, threatened"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 1560,
-      "geographic-region": 23
+      "iso3-country-or-territory": 426,
+      "geographic-region": 20,
+      "statistical-aggregate": 9
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "East Asia and Pacific (WB)",
+          "code": "WB_EAP"
+        },
+        {
+          "entity": "Europe and Central Asia (WB)",
+          "code": "WB_ECA"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and Caribbean (WB)",
+          "code": "WB_LAC"
+        },
+        {
+          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
+          "code": "WB_MENAP"
+        },
+        {
+          "entity": "North America (WB)",
+          "code": "WB_NA"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "forest-transition-phase",
+    "title": "Forest transition phase",
+    "url": "https://ourworldindata.org/grapher/forest-transition-phase",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Forest Transition Phase"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 170,
+      "geographic-region": 2,
+      "entity-without-code": 2,
+      "statistical-aggregate": 1
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Micronesia",
+          "code": ""
+        },
+        {
+          "entity": "U.S. Virgin Islands",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Serbia and Montenegro",
+          "code": "OWID_SRM"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "gender-development-index",
+    "title": "Gender Development Index",
+    "url": "https://ourworldindata.org/grapher/gender-development-index",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Gender Development Index",
+      "World region according to OWID"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 4897,
+      "geographic-region": 310,
+      "entity-without-code": 144,
+      "statistical-aggregate": 99
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "East Asia and the Pacific (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "Europe and Central Asia (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "North America",
+          "code": "OWID_NAM"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Arab States (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "High human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Low human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Medium human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Very high human development (UNDP)",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "health-expenditure-government-expenditure",
+    "title": "Health spending as a share of total government spending",
+    "url": "https://ourworldindata.org/grapher/health-expenditure-government-expenditure",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Domestic general government health expenditure (GGHE-D) as percentage of general government expenditure (GGE) (%)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 4540,
+      "geographic-region": 120,
+      "other-geographic-code": 72,
+      "statistical-aggregate": 24
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa (WHO)",
+          "code": "WHO_AFR"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Europe (WHO)",
+          "code": "WHO_EUR"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        },
+        {
+          "entity": "South-East Asia (WHO)",
+          "code": "WHO_SEAR"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Americas (WHO)",
+          "code": "WHO_AMR"
+        },
+        {
+          "entity": "Eastern Mediterranean (WHO)",
+          "code": "WHO_EMR"
+        },
+        {
+          "entity": "Western Pacific (WHO)",
+          "code": "WHO_WPAC"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "human-trafficking-victims",
+    "title": "Human trafficking victims",
+    "url": "https://ourworldindata.org/grapher/human-trafficking-victims",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Detected victims of human trafficking, by age and sex (number) - All age ranges or no breaks by age - Both sexes"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 1784,
+      "geographic-region": 8
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions."
+    ]
+  },
+  {
+    "slug": "inequality-adjusted-human-development-index",
+    "title": "Inequality-adjusted Human Development Index",
+    "url": "https://ourworldindata.org/grapher/inequality-adjusted-human-development-index",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Inequality-adjusted Human Development Index",
+      "World region according to OWID"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 2118,
+      "geographic-region": 159,
+      "entity-without-code": 70,
+      "statistical-aggregate": 47
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "East Asia and the Pacific (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "Europe and Central Asia (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UNDP)",
+          "code": ""
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Arab States (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "High human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Low human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Medium human development (UNDP)",
+          "code": ""
+        },
+        {
+          "entity": "Very high human development (UNDP)",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "is-antibiotic-use-in-livestock-above-global-guidelines",
+    "title": "Is antibiotic use in livestock above proposed guidelines from antimicrobial resistance researchers?",
+    "url": "https://ourworldindata.org/grapher/is-antibiotic-use-in-livestock-above-global-guidelines",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Antimicrobial usage in livestock (mg per population corrected units)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 189,
+      "geographic-region": 2,
+      "statistical-aggregate": 1
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Sudan (former)",
+          "code": "OWID_SDN"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "lead-petrol-ban",
+    "title": "Global phase-out of leaded petrol in road vehicles",
+    "url": "https://ourworldindata.org/grapher/lead-petrol-ban",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Which countries have banned the use of leaded petrol in road vehicles?"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 4572,
+      "geographic-region": 72
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        },
+        {
+          "entity": "Azerbaijan",
+          "code": "AZE"
+        },
+        {
+          "entity": "Bangladesh",
+          "code": "BGD"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions."
+    ]
+  },
+  {
+    "slug": "life-expectancy-at-age-15",
+    "title": "Life expectancy at age 15",
+    "url": "https://ourworldindata.org/grapher/life-expectancy-at-age-15",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "e10"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 36592,
+      "geographic-region": 1208,
+      "entity-without-code": 1055,
+      "statistical-aggregate": 1356,
+      "income-group": 74
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -2078,107 +2756,6 @@
       ],
       "geographic-region": [
         {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "hiv-expenditure",
-    "title": "HIV expenditure on prevention and treatment",
-    "url": "https://ourworldindata.org/grapher/hiv-expenditure",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Expenditure on HIV prevention and treatment"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 1600,
-      "geographic-region": 26
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "imported-or-exported-co-emissions-per-capita",
-    "title": "Imported or exported CO₂ emissions per capita",
-    "url": "https://ourworldindata.org/grapher/imported-or-exported-co-emissions-per-capita",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Annual CO₂ emissions embedded in trade (per capita)"
-    ],
-    "entity_counts": {
-      "geographic-region": 455,
-      "iso3-country-or-territory": 4148,
-      "statistical-aggregate": 176
-    },
-    "entity_examples": {
-      "geographic-region": [
-        {
           "entity": "Africa",
           "code": "OWID_AFR"
         },
@@ -2187,68 +2764,84 @@
           "code": "OWID_ASI"
         },
         {
-          "entity": "Asia (excl. China and India)",
-          "code": ""
+          "entity": "Central African Republic",
+          "code": "CAF"
         },
         {
           "entity": "Europe",
           "code": "OWID_EUR"
         },
         {
-          "entity": "Europe (excl. EU-27)",
+          "entity": "Latin America and the Caribbean",
           "code": ""
         },
         {
-          "entity": "Europe (excl. EU-28)",
+          "entity": "Northern America",
           "code": ""
         },
         {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
+          "entity": "Oceania",
+          "code": "OWID_OCE"
         },
         {
-          "entity": "European Union (28)",
-          "code": ""
+          "entity": "South Africa",
+          "code": "ZAF"
         }
       ],
-      "iso3-country-or-territory": [
+      "entity-without-code": [
         {
-          "entity": "Albania",
-          "code": "ALB"
+          "entity": "Americas",
+          "code": ""
         },
         {
-          "entity": "Argentina",
-          "code": "ARG"
+          "entity": "England and Wales",
+          "code": ""
         },
         {
-          "entity": "Armenia",
-          "code": "ARM"
+          "entity": "High-and-upper-middle-income countries",
+          "code": ""
         },
         {
-          "entity": "Australia",
-          "code": "AUS"
+          "entity": "Less developed regions",
+          "code": ""
         },
         {
-          "entity": "Austria",
-          "code": "AUT"
+          "entity": "Less developed regions, excluding China",
+          "code": ""
         },
         {
-          "entity": "Azerbaijan",
-          "code": "AZE"
+          "entity": "Low-and-Lower-middle-income countries",
+          "code": ""
         },
         {
-          "entity": "Bahrain",
-          "code": "BHR"
+          "entity": "Low-and-middle-income countries",
+          "code": ""
         },
         {
-          "entity": "Bangladesh",
-          "code": "BGD"
+          "entity": "Middle-income countries",
+          "code": ""
         }
       ],
       "statistical-aggregate": [
         {
           "entity": "High-income countries",
           "code": "OWID_HIC"
+        },
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        },
+        {
+          "entity": "Land-locked Developing Countries (LLDC)",
+          "code": ""
+        },
+        {
+          "entity": "Least developed countries",
+          "code": ""
+        },
+        {
+          "entity": "Less developed regions, excluding least developed countries",
+          "code": ""
         },
         {
           "entity": "Low-income countries",
@@ -2259,12 +2852,14 @@
           "code": "OWID_LMC"
         },
         {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
-        },
+          "entity": "Small Island Developing States (SIDS)",
+          "code": ""
+        }
+      ],
+      "income-group": [
         {
-          "entity": "World",
-          "code": "OWID_WRL"
+          "entity": "No income group available",
+          "code": ""
         }
       ]
     },
@@ -2272,82 +2867,20 @@
     "coordinate_examples": [],
     "notes": [
       "Contains entities that appear to be geographic regions.",
+      "Contains income-group aggregates.",
       "Contains statistical aggregates or special entities."
     ]
   },
   {
-    "slug": "informal-employment-in-agriculture",
-    "title": "Share of workers in informal employment in the agricultural sector",
-    "url": "https://ourworldindata.org/grapher/informal-employment-in-agriculture",
+    "slug": "male-labor-participation-rate",
+    "title": "Male labor force participation rate",
+    "url": "https://ourworldindata.org/grapher/male-labor-participation-rate",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Share of workers in informal employment in the agricultural sector"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 1185,
-      "geographic-region": 25
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Bahamas",
-          "code": "BHS"
-        },
-        {
-          "entity": "Bangladesh",
-          "code": "BGD"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "labor-participation-rate",
-    "title": "Labor force participation rate",
-    "url": "https://ourworldindata.org/grapher/labor-participation-rate",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Labor force participation rate"
+      "Male labor force participation rate"
     ],
     "entity_counts": {
       "iso3-country-or-territory": 6610,
@@ -2458,9 +2991,154 @@
     ]
   },
   {
-    "slug": "leading-cause-of-death",
-    "title": "Leading causes of death",
-    "url": "https://ourworldindata.org/grapher/leading-cause-of-death",
+    "slug": "mechanisms-to-enhance-policy-for-sustainable-development",
+    "title": "Mechanisms in place to enhance policy coherence for sustainable development",
+    "url": "https://ourworldindata.org/grapher/mechanisms-to-enhance-policy-for-sustainable-development",
+    "status": "country-or-territory-data",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Mechanisms in place to enhance policy coherence for sustainable development (%)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 89
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        },
+        {
+          "entity": "Azerbaijan",
+          "code": "AZE"
+        },
+        {
+          "entity": "Bahrain",
+          "code": "BHR"
+        },
+        {
+          "entity": "Belarus",
+          "code": "BLR"
+        },
+        {
+          "entity": "Belgium",
+          "code": "BEL"
+        },
+        {
+          "entity": "Belize",
+          "code": "BLZ"
+        },
+        {
+          "entity": "Bolivia",
+          "code": "BOL"
+        },
+        {
+          "entity": "Bosnia and Herzegovina",
+          "code": "BIH"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": []
+  },
+  {
+    "slug": "mismanaged-plastic-waste-per-capita",
+    "title": "Mismanaged plastic waste per capita",
+    "url": "https://ourworldindata.org/grapher/mismanaged-plastic-waste-per-capita",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Mismanaged plastic waste per capita"
+    ],
+    "entity_counts": {
+      "geographic-region": 6,
+      "iso3-country-or-territory": 158,
+      "statistical-aggregate": 1
+    },
+    "entity_examples": {
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "North America",
+          "code": "OWID_NAM"
+        },
+        {
+          "entity": "Oceania",
+          "code": "OWID_OCE"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "iso3-country-or-territory": [
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Bahamas",
+          "code": "BHS"
+        },
+        {
+          "entity": "Bahrain",
+          "code": "BHR"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "natural-disaster-deaths-ihme",
+    "title": "Number of deaths from natural disasters",
+    "url": "https://ourworldindata.org/grapher/natural-disaster-deaths-ihme",
     "status": "download-failed",
     "columns": [],
     "entity_counts": {},
@@ -2471,21 +3149,383 @@
     "error": "HTTP Error 403: Forbidden"
   },
   {
-    "slug": "life-expectancy-unwpp",
-    "title": "Life expectancy at birth",
-    "url": "https://ourworldindata.org/grapher/life-expectancy-unwpp",
+    "slug": "number-of-asian-elephants",
+    "title": "Number of Asian elephants",
+    "url": "https://ourworldindata.org/grapher/number-of-asian-elephants",
+    "status": "country-or-territory-data",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Number of Asian elephants"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 41
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Bangladesh",
+          "code": "BGD"
+        },
+        {
+          "entity": "Bhutan",
+          "code": "BTN"
+        },
+        {
+          "entity": "Cambodia",
+          "code": "KHM"
+        },
+        {
+          "entity": "China",
+          "code": "CHN"
+        },
+        {
+          "entity": "India",
+          "code": "IND"
+        },
+        {
+          "entity": "Indonesia",
+          "code": "IDN"
+        },
+        {
+          "entity": "Laos",
+          "code": "LAO"
+        },
+        {
+          "entity": "Malaysia",
+          "code": "MYS"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": []
+  },
+  {
+    "slug": "number-of-neonatal-deaths-ihme",
+    "title": "Number of neonatal deaths",
+    "url": "https://ourworldindata.org/grapher/number-of-neonatal-deaths-ihme",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Life expectancy at birth"
+      "Neonatal deaths"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 17316,
+      "iso3-country-or-territory": 14140,
+      "geographic-region": 140,
+      "statistical-aggregate": 70
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "oda-for-scholarships",
+    "title": "Gross overseas development assistance from all donors for scholarships",
+    "url": "https://ourworldindata.org/grapher/oda-for-scholarships",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Total official flows for scholarships, by recipient countries (millions of constant 2024 United States dollars)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 2654,
+      "geographic-region": 171,
+      "entity-without-code": 19,
+      "statistical-aggregate": 54
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Anguilla",
+          "code": "AIA"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
+        },
+        {
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Europe (UN)",
+          "code": "UN_EUR"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UN SDG)",
+          "code": "UNSDG_LAC"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UN)",
+          "code": "UN_LAC"
+        },
+        {
+          "entity": "Oceania (UN)",
+          "code": "UN_OCE"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Developing regions",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        },
+        {
+          "entity": "Least Developed Countries (LDCs)",
+          "code": ""
+        },
+        {
+          "entity": "Small Island Developing States (SIDS)",
+          "code": ""
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "per-capita-co2-coal",
+    "title": "Per capita CO₂ emissions from coal",
+    "url": "https://ourworldindata.org/grapher/per-capita-co2-coal",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Annual CO₂ emissions from coal (per capita)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 17967,
+      "geographic-region": 2613,
+      "statistical-aggregate": 955
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
+        },
+        {
+          "entity": "Asia",
+          "code": "OWID_ASI"
+        },
+        {
+          "entity": "Asia (excl. China and India)",
+          "code": ""
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "Europe (excl. EU-27)",
+          "code": ""
+        },
+        {
+          "entity": "Europe (excl. EU-28)",
+          "code": ""
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "period-average-age-of-mothers",
+    "title": "Average age of mothers at childbirth",
+    "url": "https://ourworldindata.org/grapher/period-average-age-of-mothers",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Mean age at childbearing"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 17535,
       "geographic-region": 592,
-      "statistical-aggregate": 592,
-      "entity-without-code": 222
+      "entity-without-code": 239,
+      "statistical-aggregate": 592
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -2556,6 +3596,28 @@
           "code": "ZAF"
         }
       ],
+      "entity-without-code": [
+        {
+          "entity": "England and Wales",
+          "code": ""
+        },
+        {
+          "entity": "Less developed regions",
+          "code": ""
+        },
+        {
+          "entity": "Less developed regions, excluding China",
+          "code": ""
+        },
+        {
+          "entity": "More developed regions",
+          "code": ""
+        },
+        {
+          "entity": "Scotland",
+          "code": ""
+        }
+      ],
       "statistical-aggregate": [
         {
           "entity": "High-income countries",
@@ -2589,20 +3651,6 @@
           "entity": "World",
           "code": "OWID_WRL"
         }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Less developed regions",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions, excluding China",
-          "code": ""
-        },
-        {
-          "entity": "More developed regions",
-          "code": ""
-        }
       ]
     },
     "has_latitude_longitude": false,
@@ -2613,21 +3661,22 @@
     ]
   },
   {
-    "slug": "mandatory-childhood-vaccination",
-    "title": "Which countries have mandatory childhood vaccination policies?",
-    "url": "https://ourworldindata.org/grapher/mandatory-childhood-vaccination",
+    "slug": "polio-vaccine-coverage-of-one-year-olds",
+    "title": "Share of one-year-olds who are vaccinated against polio",
+    "url": "https://ourworldindata.org/grapher/polio-vaccine-coverage-of-one-year-olds",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Are childhood vaccinations mandatory?"
+      "Polio (Pol3, historical series)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 200,
-      "geographic-region": 2,
-      "statistical-aggregate": 1,
-      "entity-without-code": 1
+      "iso3-country-or-territory": 8018,
+      "geographic-region": 756,
+      "other-geographic-code": 135,
+      "statistical-aggregate": 225,
+      "entity-without-code": 45
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -2644,10 +3693,6 @@
           "code": "DZA"
         },
         {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
           "entity": "Andorra",
           "code": "AND"
         },
@@ -2656,211 +3701,70 @@
           "code": "AGO"
         },
         {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
           "entity": "Antigua and Barbuda",
           "code": "ATG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
         },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Sint Eustatius",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "medium-high-level-implementation-of-sustainable-public-procurement",
-    "title": "Level of implementation of sustainable procurement policies and  plans",
-    "url": "https://ourworldindata.org/grapher/medium-high-level-implementation-of-sustainable-public-procurement",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Number of countries implementing sustainable public procurement policies and action plans"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 135,
-      "other-geographic-code": 3,
-      "geographic-region": 4
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
         {
           "entity": "Argentina",
           "code": "ARG"
         },
         {
-          "entity": "Australia",
-          "code": "AUS"
+          "entity": "Armenia",
+          "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa",
+          "code": "OWID_AFR"
         },
         {
-          "entity": "Austria",
-          "code": "AUT"
+          "entity": "Africa (WHO)",
+          "code": "WHO_AFR"
         },
         {
-          "entity": "Bangladesh",
-          "code": "BGD"
+          "entity": "Asia",
+          "code": "OWID_ASI"
         },
         {
-          "entity": "Belgium",
-          "code": "BEL"
+          "entity": "Central African Republic",
+          "code": "CAF"
         },
         {
-          "entity": "Bolivia",
-          "code": "BOL"
+          "entity": "East Asia and the Pacific (UNICEF)",
+          "code": ""
         },
         {
-          "entity": "Brazil",
-          "code": "BRA"
+          "entity": "Eastern and Southern Africa (UNICEF)",
+          "code": ""
         },
         {
-          "entity": "Bulgaria",
-          "code": "BGR"
+          "entity": "Europe",
+          "code": "OWID_EUR"
+        },
+        {
+          "entity": "Europe (WHO)",
+          "code": "WHO_EUR"
         }
       ],
       "other-geographic-code": [
         {
-          "entity": "Australia and New Zealand (UN SDG)",
-          "code": "UNSDG_ANZ"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Oceania (UN)",
-          "code": "UN_OCE"
+          "entity": "Americas (WHO)",
+          "code": "WHO_AMR"
         },
         {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "mobile-cellular-subscriptions-per-100-people",
-    "title": "Mobile phone subscriptions per 100 people",
-    "url": "https://ourworldindata.org/grapher/mobile-cellular-subscriptions-per-100-people",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Mobile cellular subscriptions (per 100 people)"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 8899,
-      "geographic-region": 450,
-      "statistical-aggregate": 172
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
+          "entity": "Eastern Mediterranean (WHO)",
+          "code": "WHO_EMR"
         },
         {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "East Asia and Pacific (WB)",
-          "code": "WB_EAP"
-        },
-        {
-          "entity": "Europe and Central Asia (WB)",
-          "code": "WB_ECA"
-        },
-        {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
-        },
-        {
-          "entity": "Latin America and Caribbean (WB)",
-          "code": "WB_LAC"
-        },
-        {
-          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
-          "code": "WB_MENAP"
-        },
-        {
-          "entity": "North America (WB)",
-          "code": "WB_NA"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
+          "entity": "Western Pacific (WHO)",
+          "code": "WHO_WPAC"
         }
       ],
       "statistical-aggregate": [
         {
           "entity": "High-income countries",
           "code": "OWID_HIC"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
         },
         {
           "entity": "Low-income countries",
@@ -2878,6 +3782,12 @@
           "entity": "World",
           "code": "OWID_WRL"
         }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Middle-income countries",
+          "code": ""
+        }
       ]
     },
     "has_latitude_longitude": false,
@@ -2888,716 +3798,29 @@
     ]
   },
   {
-    "slug": "neighbors-different-religion",
-    "title": "Share who say they would not want neighbors of a different religion",
-    "url": "https://ourworldindata.org/grapher/neighbors-different-religion",
+    "slug": "population-with-alcohol-use-disorders",
+    "title": "Share of population with alcohol use disorders",
+    "url": "https://ourworldindata.org/grapher/population-with-alcohol-use-disorders",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Neighbors of a different religion: Mentioned"
+      "Alcohol use disorders, 12-month prevalence (%) - Both sexes"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 201,
-      "entity-without-code": 1,
+      "iso3-country-or-territory": 188,
       "geographic-region": 2
     },
     "entity_examples": {
       "iso3-country-or-territory": [
         {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
-          "entity": "Azerbaijan",
-          "code": "AZE"
-        },
-        {
-          "entity": "Bangladesh",
-          "code": "BGD"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Northern Ireland",
-          "code": ""
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "number-of-births-per-year",
-    "title": "Number of births",
-    "url": "https://ourworldindata.org/grapher/number-of-births-per-year",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Number of births",
-      "Projected (Projected)"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 35334,
-      "geographic-region": 2114,
-      "statistical-aggregate": 1208,
-      "entity-without-code": 453
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
           "entity": "Afghanistan",
           "code": "AFG"
         },
         {
           "entity": "Albania",
           "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Africa (UN)",
-          "code": "UN_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Asia (UN)",
-          "code": "UN_ASI"
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "Europe (UN)",
-          "code": "UN_EUR"
-        },
-        {
-          "entity": "Latin America and the Caribbean (UN)",
-          "code": "UN_LAC"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Least developed countries",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions, excluding least developed countries",
-          "code": ""
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Less developed regions",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions, excluding China",
-          "code": ""
-        },
-        {
-          "entity": "More developed regions",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "number-of-people-living-with-hiv",
-    "title": "Number of people living with HIV",
-    "url": "https://ourworldindata.org/grapher/number-of-people-living-with-hiv",
-    "status": "download-failed",
-    "columns": [],
-    "entity_counts": {},
-    "entity_examples": {},
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [],
-    "error": "HTTP Error 403: Forbidden"
-  },
-  {
-    "slug": "oecd-expenditures-on-government-outsourcing-gdp",
-    "title": "Spending on government outsourcing as share of GDP",
-    "url": "https://ourworldindata.org/grapher/oecd-expenditures-on-government-outsourcing-gdp",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Expenditures on government outsourcing by economic transaction - Total"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 661,
-      "entity-without-code": 32,
-      "geographic-region": 16
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Belgium",
-          "code": "BEL"
-        },
-        {
-          "entity": "Brazil",
-          "code": "BRA"
-        },
-        {
-          "entity": "Bulgaria",
-          "code": "BGR"
-        },
-        {
-          "entity": "Canada",
-          "code": "CAN"
-        },
-        {
-          "entity": "Colombia",
-          "code": "COL"
-        },
-        {
-          "entity": "Costa Rica",
-          "code": "CRI"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "EU countries in OECD",
-          "code": ""
-        },
-        {
-          "entity": "OECD countries",
-          "code": ""
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
-    ]
-  },
-  {
-    "slug": "per-capita-alcohol-1890",
-    "title": "Alcohol consumption per capita",
-    "url": "https://ourworldindata.org/grapher/per-capita-alcohol-1890",
-    "status": "country-or-territory-data",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Per capita alcohol consumption"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 121
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Belgium",
-          "code": "BEL"
-        },
-        {
-          "entity": "Canada",
-          "code": "CAN"
-        },
-        {
-          "entity": "Denmark",
-          "code": "DNK"
-        },
-        {
-          "entity": "Finland",
-          "code": "FIN"
-        },
-        {
-          "entity": "France",
-          "code": "FRA"
-        },
-        {
-          "entity": "Germany",
-          "code": "DEU"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": []
-  },
-  {
-    "slug": "per-capita-nitrous-oxide",
-    "title": "Per capita nitrous oxide emissions",
-    "url": "https://ourworldindata.org/grapher/per-capita-nitrous-oxide",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Per capita nitrous oxide emissions including land use"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 33989,
-      "geographic-region": 1575,
-      "statistical-aggregate": 875
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
-        },
-        {
-          "entity": "North America",
-          "code": "OWID_NAM"
-        },
-        {
-          "entity": "Oceania",
-          "code": "OWID_OCE"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "plastic-waste-per-capita",
-    "title": "Plastic waste generation per capita",
-    "url": "https://ourworldindata.org/grapher/plastic-waste-per-capita",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Per capita plastic waste"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 184,
-      "statistical-aggregate": 1,
-      "geographic-region": 1
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Channel Islands",
-          "code": "OWID_CIS"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "population-peak-status",
-    "title": "Has the population peaked?",
-    "url": "https://ourworldindata.org/grapher/population-peak-status",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Population",
-      "Population (Projected)",
-      "Population peak status",
-      "Population peak status"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 35334,
-      "geographic-region": 2114,
-      "entity-without-code": 604,
-      "statistical-aggregate": 1510
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Anguilla",
-          "code": "AIA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Africa (UN)",
-          "code": "UN_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
-        {
-          "entity": "Asia (UN)",
-          "code": "UN_ASI"
-        },
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "Europe (UN)",
-          "code": "UN_EUR"
-        },
-        {
-          "entity": "Latin America and the Caribbean (UN)",
-          "code": "UN_LAC"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Americas (UN)",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions, excluding China",
-          "code": ""
-        },
-        {
-          "entity": "More developed regions",
-          "code": ""
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Land-locked developing countries (LLDC)",
-          "code": ""
-        },
-        {
-          "entity": "Least developed countries",
-          "code": ""
-        },
-        {
-          "entity": "Less developed regions, excluding least developed countries",
-          "code": ""
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Small island developing states (SIDS)",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "prevalence-of-hepatitis-b-surface-antigen",
-    "title": "Share of children with an active hepatitis B infection",
-    "url": "https://ourworldindata.org/grapher/prevalence-of-hepatitis-b-surface-antigen",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Share of children with an active hepatitis B infection"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 281,
-      "other-geographic-code": 3,
-      "geographic-region": 30,
-      "statistical-aggregate": 7
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
         },
         {
           "entity": "Algeria",
@@ -3622,19 +3845,186 @@
         {
           "entity": "Armenia",
           "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions."
+    ]
+  },
+  {
+    "slug": "prevalence-of-undernourishment",
+    "title": "Share of people who are undernourished",
+    "url": "https://ourworldindata.org/grapher/prevalence-of-undernourishment",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "2.1.1 prevalence of undernourishment - Value (percent)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 3966,
+      "geographic-region": 776,
+      "other-geographic-code": 130,
+      "statistical-aggregate": 104
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
         },
         {
           "entity": "Australia",
           "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa (FAO)",
+          "code": "FAO_AFR"
+        },
+        {
+          "entity": "Asia (FAO)",
+          "code": "FAO_ASI"
+        },
+        {
+          "entity": "Caribbean (FAO)",
+          "code": "FAO_CAR"
+        },
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Central Asia (FAO)",
+          "code": "FAO_CAS"
+        },
+        {
+          "entity": "Central Asia and Southern Asia (FAO)",
+          "code": "FAO_CSA"
+        },
+        {
+          "entity": "Eastern Africa (FAO)",
+          "code": "FAO_EAF"
+        },
+        {
+          "entity": "Eastern Asia (FAO)",
+          "code": "FAO_EAS"
         }
       ],
       "other-geographic-code": [
         {
-          "entity": "Australia and New Zealand (UN SDG)",
-          "code": "UNSDG_ANZ"
+          "entity": "Americas (FAO)",
+          "code": "FAO_AME"
+        },
+        {
+          "entity": "Australia and New Zealand (FAO)",
+          "code": "FAO_ANZ"
+        },
+        {
+          "entity": "Central America (FAO)",
+          "code": "FAO_CAM"
+        },
+        {
+          "entity": "Melanesia (FAO)",
+          "code": "FAO_MEL"
+        },
+        {
+          "entity": "Polynesia (FAO)",
+          "code": "FAO_POL"
         }
       ],
+      "statistical-aggregate": [
+        {
+          "entity": "Land Locked Developing Countries (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "Least Developed Countries (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "Small Island Developing States (FAO)",
+          "code": ""
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "proportion-of-forest-area-with-long-term-management-plan",
+    "title": "Share of forest with a long-term management plan",
+    "url": "https://ourworldindata.org/grapher/proportion-of-forest-area-with-long-term-management-plan",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Proportion of forest area with a long-term management plan (%)"
+    ],
+    "entity_counts": {
+      "geographic-region": 84,
+      "iso3-country-or-territory": 765,
+      "other-geographic-code": 6,
+      "statistical-aggregate": 18
+    },
+    "entity_examples": {
       "geographic-region": [
+        {
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
+        },
+        {
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
+        },
         {
           "entity": "Central African Republic",
           "code": "CAF"
@@ -3648,24 +4038,56 @@
           "code": "UNSDG_ESEA"
         },
         {
+          "entity": "Europe (UN)",
+          "code": "UN_EUR"
+        },
+        {
           "entity": "Europe and Northern America (UN SDG)",
           "code": "UNSDG_ENA"
         },
         {
           "entity": "Latin America and the Caribbean (UN SDG)",
           "code": "UNSDG_LAC"
+        }
+      ],
+      "iso3-country-or-territory": [
+        {
+          "entity": "Algeria",
+          "code": "DZA"
         },
         {
-          "entity": "Latin America and the Caribbean (UN)",
-          "code": "UN_LAC"
+          "entity": "American Samoa",
+          "code": "ASM"
         },
         {
-          "entity": "Northern Africa and Western Asia (UN SDG)",
-          "code": "UNSDG_NAWA"
+          "entity": "Andorra",
+          "code": "AND"
         },
         {
-          "entity": "Oceania (UN)",
-          "code": "UN_OCE"
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        },
+        {
+          "entity": "Bangladesh",
+          "code": "BGD"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Australia and New Zealand (UN SDG)",
+          "code": "UNSDG_ANZ"
         }
       ],
       "statistical-aggregate": [
@@ -3691,19 +4113,19 @@
     ]
   },
   {
-    "slug": "progress-towards-guinea-worm-disease-eradication",
-    "title": "Countries where guinea worm disease is endemic",
-    "url": "https://ourworldindata.org/grapher/progress-towards-guinea-worm-disease-eradication",
+    "slug": "rate-of-new-cervical-cancer-cases-gco",
+    "title": "Rate of new cervical cancer cases",
+    "url": "https://ourworldindata.org/grapher/rate-of-new-cervical-cancer-cases-gco",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Certification status over time"
+      "Age-standardized cervical cancer incidence rate per 100,000 women"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 5790,
-      "geographic-region": 60
+      "iso3-country-or-territory": 183,
+      "geographic-region": 2
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -3720,16 +4142,8 @@
           "code": "DZA"
         },
         {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
           "entity": "Angola",
           "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
         },
         {
           "entity": "Argentina",
@@ -3738,6 +4152,14 @@
         {
           "entity": "Armenia",
           "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
         }
       ],
       "geographic-region": [
@@ -3758,23 +4180,29 @@
     ]
   },
   {
-    "slug": "railways-passengers-carried-passenger-km",
-    "title": "Passenger-kilometers by rail",
-    "url": "https://ourworldindata.org/grapher/railways-passengers-carried-passenger-km",
+    "slug": "reported-cases-of-measles",
+    "title": "Reported cases of measles",
+    "url": "https://ourworldindata.org/grapher/reported-cases-of-measles",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Railways, passengers carried (passenger-km)"
+      "Measles - number of reported cases"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 2117,
-      "geographic-region": 150,
-      "statistical-aggregate": 69
+      "iso3-country-or-territory": 9101,
+      "geographic-region": 230,
+      "other-geographic-code": 135,
+      "statistical-aggregate": 47,
+      "entity-without-code": 25
     },
     "entity_examples": {
       "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
         {
           "entity": "Albania",
           "code": "ALB"
@@ -3784,76 +4212,76 @@
           "code": "DZA"
         },
         {
-          "entity": "Argentina",
-          "code": "ARG"
+          "entity": "American Samoa",
+          "code": "ASM"
         },
         {
-          "entity": "Armenia",
-          "code": "ARM"
+          "entity": "Andorra",
+          "code": "AND"
         },
         {
-          "entity": "Australia",
-          "code": "AUS"
+          "entity": "Angola",
+          "code": "AGO"
         },
         {
-          "entity": "Austria",
-          "code": "AUT"
+          "entity": "Anguilla",
+          "code": "AIA"
         },
         {
-          "entity": "Azerbaijan",
-          "code": "AZE"
-        },
-        {
-          "entity": "Bangladesh",
-          "code": "BGD"
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
         }
       ],
       "geographic-region": [
         {
-          "entity": "East Asia and Pacific (WB)",
-          "code": "WB_EAP"
+          "entity": "Africa (WHO)",
+          "code": "WHO_AFR"
         },
         {
-          "entity": "Europe and Central Asia (WB)",
-          "code": "WB_ECA"
+          "entity": "Central African Republic",
+          "code": "CAF"
         },
         {
-          "entity": "European Union (27)",
-          "code": "OWID_EU27"
-        },
-        {
-          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
-          "code": "WB_MENAP"
-        },
-        {
-          "entity": "North America (WB)",
-          "code": "WB_NA"
+          "entity": "Europe (WHO)",
+          "code": "WHO_EUR"
         },
         {
           "entity": "South Africa",
           "code": "ZAF"
         },
         {
-          "entity": "South Asia (WB)",
-          "code": "WB_SA"
+          "entity": "South-East Asia (WHO)",
+          "code": "WHO_SEAR"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Americas (WHO)",
+          "code": "WHO_AMR"
+        },
+        {
+          "entity": "Eastern Mediterranean (WHO)",
+          "code": "WHO_EMR"
+        },
+        {
+          "entity": "Western Pacific (WHO)",
+          "code": "WHO_WPAC"
         }
       ],
       "statistical-aggregate": [
         {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
         },
         {
           "entity": "World",
           "code": "OWID_WRL"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Wallis and Futuna Islands",
+          "code": ""
         }
       ]
     },
@@ -3862,69 +4290,6 @@
     "notes": [
       "Contains entities that appear to be geographic regions.",
       "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "remittance-costs-as-share-of-amount-remitted",
-    "title": "Remittance costs as a proportion of the amount remitted",
-    "url": "https://ourworldindata.org/grapher/remittance-costs-as-share-of-amount-remitted",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Average remittance costs of sending $200 for a sending country as a proportion of the amount remitted (%)"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 470,
-      "geographic-region": 11
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Bahrain",
-          "code": "BHR"
-        },
-        {
-          "entity": "Belgium",
-          "code": "BEL"
-        },
-        {
-          "entity": "Brazil",
-          "code": "BRA"
-        },
-        {
-          "entity": "Cameroon",
-          "code": "CMR"
-        },
-        {
-          "entity": "Canada",
-          "code": "CAN"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions."
     ]
   },
   {
@@ -3982,23 +4347,22 @@
     "notes": []
   },
   {
-    "slug": "share-cereals-animal-feed",
-    "title": "Share of cereals allocated to animal feed",
-    "url": "https://ourworldindata.org/grapher/share-cereals-animal-feed",
+    "slug": "share-covered-by-one-social-protection-benefit",
+    "title": "Share covered by at least one social protection benefit",
+    "url": "https://ourworldindata.org/grapher/share-covered-by-one-social-protection-benefit",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Share of cereals that are allocated to animal feed"
+      "1.3.1 - [ILO] Proportion of population covered by at least one social protection benefit, by sex (%) - SI_COV_BENFTS - Both sexes"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 10185,
-      "geographic-region": 1887,
-      "other-geographic-code": 384,
-      "entity-without-code": 103,
-      "statistical-aggregate": 767,
-      "income-group": 64
+      "iso3-country-or-territory": 500,
+      "geographic-region": 122,
+      "other-geographic-code": 9,
+      "entity-without-code": 9,
+      "statistical-aggregate": 28
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -4015,8 +4379,16 @@
           "code": "DZA"
         },
         {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
           "entity": "Angola",
           "code": "AGO"
+        },
+        {
+          "entity": "Anguilla",
+          "code": "AIA"
         },
         {
           "entity": "Antigua and Barbuda",
@@ -4025,14 +4397,130 @@
         {
           "entity": "Argentina",
           "code": "ARG"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
         },
         {
-          "entity": "Armenia",
-          "code": "ARM"
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
         },
         {
-          "entity": "Australia",
-          "code": "AUS"
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "Central and Southern Asia (UN SDG)",
+          "code": "UNSDG_CSA"
+        },
+        {
+          "entity": "Eastern and South-Eastern Asia (UN SDG)",
+          "code": "UNSDG_ESEA"
+        },
+        {
+          "entity": "Europe (UN)",
+          "code": "UN_EUR"
+        },
+        {
+          "entity": "Europe and Northern America (UN SDG)",
+          "code": "UNSDG_ENA"
+        },
+        {
+          "entity": "Latin America and the Caribbean (UN SDG)",
+          "code": "UNSDG_LAC"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Australia and New Zealand (UN SDG)",
+          "code": "UNSDG_ANZ"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Developing regions",
+          "code": ""
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
+        },
+        {
+          "entity": "Least Developed Countries (LDCs)",
+          "code": ""
+        },
+        {
+          "entity": "Small Island Developing States (SIDS)",
+          "code": ""
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "share-global-forest",
+    "title": "Share of global forest area",
+    "url": "https://ourworldindata.org/grapher/share-global-forest",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Share of global forest area"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 8388,
+      "geographic-region": 324,
+      "entity-without-code": 36,
+      "statistical-aggregate": 180
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "American Samoa",
+          "code": "ASM"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Anguilla",
+          "code": "AIA"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
         }
       ],
       "geographic-region": [
@@ -4041,90 +4529,44 @@
           "code": "OWID_AFR"
         },
         {
-          "entity": "Africa (FAO)",
-          "code": "FAO_AFR"
-        },
-        {
           "entity": "Asia",
           "code": "OWID_ASI"
-        },
-        {
-          "entity": "Asia (FAO)",
-          "code": "FAO_ASI"
-        },
-        {
-          "entity": "Caribbean (FAO)",
-          "code": "FAO_CAR"
         },
         {
           "entity": "Central African Republic",
           "code": "CAF"
         },
         {
-          "entity": "Central Asia (FAO)",
-          "code": "FAO_CAS"
+          "entity": "Europe",
+          "code": "OWID_EUR"
         },
         {
-          "entity": "Eastern Africa (FAO)",
-          "code": "FAO_EAF"
-        }
-      ],
-      "other-geographic-code": [
-        {
-          "entity": "Americas (FAO)",
-          "code": "FAO_AME"
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
         },
         {
-          "entity": "Australia and New Zealand (FAO)",
-          "code": "FAO_ANZ"
+          "entity": "North America",
+          "code": "OWID_NAM"
         },
         {
-          "entity": "Central America (FAO)",
-          "code": "FAO_CAM"
+          "entity": "Oceania",
+          "code": "OWID_OCE"
         },
         {
-          "entity": "Melanesia (FAO)",
-          "code": "FAO_MEL"
-        },
-        {
-          "entity": "Micronesia (FAO)",
-          "code": "FAO_MIC"
-        },
-        {
-          "entity": "Polynesia (FAO)",
-          "code": "FAO_POL"
+          "entity": "South Africa",
+          "code": "ZAF"
         }
       ],
       "entity-without-code": [
         {
-          "entity": "Belgium-Luxembourg (FAO)",
-          "code": ""
-        },
-        {
-          "entity": "China (FAO)",
+          "entity": "Ascension, Saint Helena and Tristan da Cunha",
           "code": ""
         }
       ],
       "statistical-aggregate": [
         {
-          "entity": "Czechoslovakia",
-          "code": "OWID_CZS"
-        },
-        {
-          "entity": "Ethiopia (former)",
-          "code": "OWID_ERE"
-        },
-        {
           "entity": "High-income countries",
           "code": "OWID_HIC"
-        },
-        {
-          "entity": "Land Locked Developing Countries (FAO)",
-          "code": ""
-        },
-        {
-          "entity": "Least Developed Countries (FAO)",
-          "code": ""
         },
         {
           "entity": "Low-income countries",
@@ -4135,94 +4577,12 @@
           "code": "OWID_LMC"
         },
         {
-          "entity": "Net Food Importing Developing Countries (FAO)",
-          "code": ""
-        }
-      ],
-      "income-group": [
-        {
-          "entity": "Low Income Food Deficit Countries (FAO)",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains income-group aggregates.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "share-global-excess-nitrogen",
-    "title": "Share of global excess nitrogen from croplands",
-    "url": "https://ourworldindata.org/grapher/share-global-excess-nitrogen",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "share_global_excess_nitrogen"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 189,
-      "geographic-region": 2,
-      "statistical-aggregate": 2
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
         },
         {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Australia",
-          "code": "AUS"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
-        },
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        },
-        {
-          "entity": "Northern Cyprus",
-          "code": "OWID_CYN"
+          "entity": "World",
+          "code": "OWID_WRL"
         }
       ]
     },
@@ -4371,150 +4731,32 @@
     ]
   },
   {
-    "slug": "share-of-deaths-registered",
-    "title": "Share of deaths that are registered",
-    "url": "https://ourworldindata.org/grapher/share-of-deaths-registered",
+    "slug": "share-of-e-coli-bloodstream-infections-due-to-antimicrobial-resistant-bacteria",
+    "title": "Share of E. coli infections resistant to cephalosporins",
+    "url": "https://ourworldindata.org/grapher/share-of-e-coli-bloodstream-infections-due-to-antimicrobial-resistant-bacteria",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Share of deaths that are registered",
-      "World region according to OWID"
+      "Percentage of bloodstream infection due to Escherichia coli resistant to 3rd-generation cephalosporin (e.g., ESBL- E. coli) among patients seeking care and whose blood sample is taken and tested (%)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 852,
-      "geographic-region": 8,
-      "statistical-aggregate": 5,
-      "entity-without-code": 2
+      "geographic-region": 68,
+      "iso3-country-or-territory": 408,
+      "other-geographic-code": 4,
+      "entity-without-code": 4,
+      "statistical-aggregate": 21
     },
     "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "American Samoa",
-          "code": "ASM"
-        },
-        {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        }
-      ],
       "geographic-region": [
         {
-          "entity": "Central African Republic",
-          "code": "CAF"
+          "entity": "Africa (UN)",
+          "code": "UN_AFR"
         },
         {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
-        }
-      ],
-      "entity-without-code": [
-        {
-          "entity": "Micronesia",
-          "code": ""
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "share-of-married-women-ages-15-49-years-whose-need-for-family-planning-is-satisfied",
-    "title": "Share of women whose family planning needs are met",
-    "url": "https://ourworldindata.org/grapher/share-of-married-women-ages-15-49-years-whose-need-for-family-planning-is-satisfied",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Proportion of women of reproductive age (aged 15-49 years) who have their need for family planning satisfied with modern methods (% of women aged 15-49 years)"
-    ],
-    "entity_counts": {
-      "iso3-country-or-territory": 476,
-      "other-geographic-code": 26,
-      "geographic-region": 290,
-      "statistical-aggregate": 80
-    },
-    "entity_examples": {
-      "iso3-country-or-territory": [
-        {
-          "entity": "Afghanistan",
-          "code": "AFG"
-        },
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Angola",
-          "code": "AGO"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Armenia",
-          "code": "ARM"
-        },
-        {
-          "entity": "Azerbaijan",
-          "code": "AZE"
-        },
-        {
-          "entity": "Bangladesh",
-          "code": "BGD"
-        }
-      ],
-      "other-geographic-code": [
-        {
-          "entity": "Australia and New Zealand (UN SDG)",
-          "code": "UNSDG_ANZ"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "Central African Republic",
-          "code": "CAF"
+          "entity": "Asia (UN)",
+          "code": "UN_ASI"
         },
         {
           "entity": "Central and Southern Asia (UN SDG)",
@@ -4539,10 +4781,52 @@
         {
           "entity": "Latin America and the Caribbean (UN)",
           "code": "UN_LAC"
+        }
+      ],
+      "iso3-country-or-territory": [
+        {
+          "entity": "Argentina",
+          "code": "ARG"
         },
         {
-          "entity": "Northern Africa and Western Asia (UN SDG)",
-          "code": "UNSDG_NAWA"
+          "entity": "Australia",
+          "code": "AUS"
+        },
+        {
+          "entity": "Austria",
+          "code": "AUT"
+        },
+        {
+          "entity": "Bahrain",
+          "code": "BHR"
+        },
+        {
+          "entity": "Bangladesh",
+          "code": "BGD"
+        },
+        {
+          "entity": "Belgium",
+          "code": "BEL"
+        },
+        {
+          "entity": "Benin",
+          "code": "BEN"
+        },
+        {
+          "entity": "Bhutan",
+          "code": "BTN"
+        }
+      ],
+      "other-geographic-code": [
+        {
+          "entity": "Australia and New Zealand (UN SDG)",
+          "code": "UNSDG_ANZ"
+        }
+      ],
+      "entity-without-code": [
+        {
+          "entity": "Developing regions",
+          "code": ""
         }
       ],
       "statistical-aggregate": [
@@ -4572,21 +4856,131 @@
     ]
   },
   {
-    "slug": "share-of-population-living-in-the-capital-city",
-    "title": "Share of population living in the capital city",
-    "url": "https://ourworldindata.org/grapher/share-of-population-living-in-the-capital-city",
+    "slug": "share-of-low-birthweight-babies-born",
+    "title": "Share of babies born with a low birthweight",
+    "url": "https://ourworldindata.org/grapher/share-of-low-birthweight-babies-born",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Share of total population living in the capital city",
-      "Projected share of total population living in the capital city (Projected)"
+      "Low-birthweight babies (% of births)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 5244,
-      "geographic-region": 245,
-      "statistical-aggregate": 183
+      "iso3-country-or-territory": 3255,
+      "geographic-region": 168,
+      "statistical-aggregate": 84
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Albania",
+          "code": "ALB"
+        },
+        {
+          "entity": "Algeria",
+          "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
+          "entity": "Australia",
+          "code": "AUS"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "East Asia and Pacific (WB)",
+          "code": "WB_EAP"
+        },
+        {
+          "entity": "Europe and Central Asia (WB)",
+          "code": "WB_ECA"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and Caribbean (WB)",
+          "code": "WB_LAC"
+        },
+        {
+          "entity": "North America (WB)",
+          "code": "WB_NA"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        },
+        {
+          "entity": "South Asia (WB)",
+          "code": "WB_SA"
+        }
+      ],
+      "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
+        {
+          "entity": "World",
+          "code": "OWID_WRL"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions.",
+      "Contains statistical aggregates or special entities."
+    ]
+  },
+  {
+    "slug": "share-of-population-living-in-poverty-by-national-poverty-lines",
+    "title": "Share of population living below national poverty lines",
+    "url": "https://ourworldindata.org/grapher/share-of-population-living-in-poverty-by-national-poverty-lines",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Poverty headcount ratio at national poverty lines (% of population)"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 1162,
+      "geographic-region": 6,
+      "statistical-aggregate": 4
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -4615,72 +5009,28 @@
           "code": "ARM"
         },
         {
-          "entity": "Australia",
-          "code": "AUS"
-        },
-        {
           "entity": "Austria",
           "code": "AUT"
+        },
+        {
+          "entity": "Azerbaijan",
+          "code": "AZE"
         }
       ],
       "geographic-region": [
-        {
-          "entity": "Africa",
-          "code": "OWID_AFR"
-        },
-        {
-          "entity": "Asia",
-          "code": "OWID_ASI"
-        },
         {
           "entity": "Central African Republic",
           "code": "CAF"
         },
         {
-          "entity": "Europe",
-          "code": "OWID_EUR"
-        },
-        {
-          "entity": "North America",
-          "code": "OWID_NAM"
-        },
-        {
-          "entity": "Oceania",
-          "code": "OWID_OCE"
-        },
-        {
           "entity": "South Africa",
           "code": "ZAF"
-        },
-        {
-          "entity": "South America",
-          "code": "OWID_SAM"
         }
       ],
       "statistical-aggregate": [
         {
-          "entity": "High-income countries",
-          "code": "OWID_HIC"
-        },
-        {
           "entity": "Kosovo",
           "code": "OWID_KOS"
-        },
-        {
-          "entity": "Low-income countries",
-          "code": "OWID_LIC"
-        },
-        {
-          "entity": "Lower-middle-income countries",
-          "code": "OWID_LMC"
-        },
-        {
-          "entity": "Upper-middle-income countries",
-          "code": "OWID_UMC"
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
         }
       ]
     },
@@ -4759,60 +5109,60 @@
     ]
   },
   {
-    "slug": "share-people-trust-journalists-country",
-    "title": "Share of people who trust journalists in their country",
-    "url": "https://ourworldindata.org/grapher/share-people-trust-journalists-country",
+    "slug": "share-pray-frequently",
+    "title": "Share of people who pray frequently",
+    "url": "https://ourworldindata.org/grapher/share-pray-frequently",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Trust journalists in this country"
+      "Share of people who pray frequently"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 110,
-      "statistical-aggregate": 1,
+      "iso3-country-or-territory": 121,
+      "entity-without-code": 1,
       "geographic-region": 1
     },
     "entity_examples": {
       "iso3-country-or-territory": [
         {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
           "entity": "Algeria",
           "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
         },
         {
           "entity": "Argentina",
           "code": "ARG"
         },
         {
+          "entity": "Armenia",
+          "code": "ARM"
+        },
+        {
           "entity": "Australia",
           "code": "AUS"
         },
         {
-          "entity": "Austria",
-          "code": "AUT"
-        },
-        {
-          "entity": "Bahrain",
-          "code": "BHR"
+          "entity": "Azerbaijan",
+          "code": "AZE"
         },
         {
           "entity": "Bangladesh",
           "code": "BGD"
         },
         {
-          "entity": "Belgium",
-          "code": "BEL"
+          "entity": "Belarus",
+          "code": "BLR"
         }
       ],
-      "statistical-aggregate": [
+      "entity-without-code": [
         {
-          "entity": "Kosovo",
-          "code": "OWID_KOS"
+          "entity": "Northern Ireland",
+          "code": ""
         }
       ],
       "geographic-region": [
@@ -4825,133 +5175,30 @@
     "has_latitude_longitude": false,
     "coordinate_examples": [],
     "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
+      "Contains entities that appear to be geographic regions."
     ]
   },
   {
-    "slug": "southern-white-rhinos",
-    "title": "Southern white rhino population",
-    "url": "https://ourworldindata.org/grapher/southern-white-rhinos",
+    "slug": "spirits-as-share-total-alcohol-consumption",
+    "title": "Spirits as a share of total alcohol consumption",
+    "url": "https://ourworldindata.org/grapher/spirits-as-share-total-alcohol-consumption",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Southern White Rhino"
+      "Alcohol, consumption of pure alcohol by type of beverage (%) - Beverage types: Spirits"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 146,
-      "geographic-region": 17,
-      "statistical-aggregate": 18
+      "iso3-country-or-territory": 3638,
+      "geographic-region": 40
     },
     "entity_examples": {
       "iso3-country-or-territory": [
         {
-          "entity": "Angola",
-          "code": "AGO"
+          "entity": "Afghanistan",
+          "code": "AFG"
         },
-        {
-          "entity": "Botswana",
-          "code": "BWA"
-        },
-        {
-          "entity": "Cote d'Ivoire",
-          "code": "CIV"
-        },
-        {
-          "entity": "Democratic Republic of Congo",
-          "code": "COD"
-        },
-        {
-          "entity": "Eswatini",
-          "code": "SWZ"
-        },
-        {
-          "entity": "Kenya",
-          "code": "KEN"
-        },
-        {
-          "entity": "Mozambique",
-          "code": "MOZ"
-        },
-        {
-          "entity": "Namibia",
-          "code": "NAM"
-        }
-      ],
-      "geographic-region": [
-        {
-          "entity": "South Africa",
-          "code": "ZAF"
-        }
-      ],
-      "statistical-aggregate": [
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
-        }
-      ]
-    },
-    "has_latitude_longitude": false,
-    "coordinate_examples": [],
-    "notes": [
-      "Contains entities that appear to be geographic regions.",
-      "Contains statistical aggregates or special entities."
-    ]
-  },
-  {
-    "slug": "sustainable-fisheries-as-a-proportion-of-gdp",
-    "title": "Sustainable fisheries as a proportion of gross domestic product",
-    "url": "https://ourworldindata.org/grapher/sustainable-fisheries-as-a-proportion-of-gdp",
-    "status": "contains-regional-entities",
-    "columns": [
-      "Entity",
-      "Code",
-      "Year",
-      "Sustainable fisheries as a proportion of GDP"
-    ],
-    "entity_counts": {
-      "geographic-region": 79,
-      "iso3-country-or-territory": 824,
-      "statistical-aggregate": 21
-    },
-    "entity_examples": {
-      "geographic-region": [
-        {
-          "entity": "Africa (UN)",
-          "code": "UN_AFR"
-        },
-        {
-          "entity": "Central and Southern Asia (UN SDG)",
-          "code": "UNSDG_CSA"
-        },
-        {
-          "entity": "Europe (UN)",
-          "code": "UN_EUR"
-        },
-        {
-          "entity": "Europe and Northern America (UN SDG)",
-          "code": "UNSDG_ENA"
-        },
-        {
-          "entity": "Latin America and the Caribbean (UN SDG)",
-          "code": "UNSDG_LAC"
-        },
-        {
-          "entity": "Latin America and the Caribbean (UN)",
-          "code": "UN_LAC"
-        },
-        {
-          "entity": "Northern Africa and Western Asia (UN SDG)",
-          "code": "UNSDG_NAWA"
-        },
-        {
-          "entity": "Northern America (UN)",
-          "code": "UN_NAM"
-        }
-      ],
-      "iso3-country-or-territory": [
         {
           "entity": "Albania",
           "code": "ALB"
@@ -4959,6 +5206,71 @@
         {
           "entity": "Algeria",
           "code": "DZA"
+        },
+        {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
+          "entity": "Angola",
+          "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
+        },
+        {
+          "entity": "Argentina",
+          "code": "ARG"
+        },
+        {
+          "entity": "Armenia",
+          "code": "ARM"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
+        }
+      ]
+    },
+    "has_latitude_longitude": false,
+    "coordinate_examples": [],
+    "notes": [
+      "Contains entities that appear to be geographic regions."
+    ]
+  },
+  {
+    "slug": "tax-revenues-as-a-share-of-gdp-unu-wider",
+    "title": "Tax revenue as share of GDP",
+    "url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider",
+    "status": "contains-regional-entities",
+    "columns": [
+      "Entity",
+      "Code",
+      "Year",
+      "Taxes including social contributions",
+      "World region according to OWID"
+    ],
+    "entity_counts": {
+      "iso3-country-or-territory": 6222,
+      "geographic-region": 71,
+      "statistical-aggregate": 15
+    },
+    "entity_examples": {
+      "iso3-country-or-territory": [
+        {
+          "entity": "Afghanistan",
+          "code": "AFG"
+        },
+        {
+          "entity": "Albania",
+          "code": "ALB"
         },
         {
           "entity": "Angola",
@@ -4977,26 +5289,28 @@
           "code": "ARG"
         },
         {
-          "entity": "Bahamas",
-          "code": "BHS"
+          "entity": "Armenia",
+          "code": "ARM"
         },
         {
-          "entity": "Bahrain",
-          "code": "BHR"
+          "entity": "Aruba",
+          "code": "ABW"
+        }
+      ],
+      "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "South Africa",
+          "code": "ZAF"
         }
       ],
       "statistical-aggregate": [
         {
-          "entity": "Least Developed Countries (LDCs)",
-          "code": ""
-        },
-        {
-          "entity": "Small Island Developing States (SIDS)",
-          "code": ""
-        },
-        {
-          "entity": "World",
-          "code": "OWID_WRL"
+          "entity": "Kosovo",
+          "code": "OWID_KOS"
         }
       ]
     },
@@ -5008,21 +5322,20 @@
     ]
   },
   {
-    "slug": "the-percentage-of-neonates-protected-at-birth-against-neonatal-tetanus",
-    "title": "Share of neonates protected at birth against neonatal tetanus",
-    "url": "https://ourworldindata.org/grapher/the-percentage-of-neonates-protected-at-birth-against-neonatal-tetanus",
+    "slug": "total-alcohol-consumption-per-capita-litres-of-pure-alcohol",
+    "title": "Alcohol consumption per person",
+    "url": "https://ourworldindata.org/grapher/total-alcohol-consumption-per-capita-litres-of-pure-alcohol",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Neonates protected at birth against neonatal tetanus (PAB) (%)"
+      "Alcohol consumption"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 2368,
-      "geographic-region": 115,
-      "other-geographic-code": 69,
-      "statistical-aggregate": 23
+      "iso3-country-or-territory": 3849,
+      "geographic-region": 210,
+      "statistical-aggregate": 105
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -5039,63 +5352,77 @@
           "code": "DZA"
         },
         {
+          "entity": "Andorra",
+          "code": "AND"
+        },
+        {
           "entity": "Angola",
           "code": "AGO"
         },
         {
-          "entity": "Bahamas",
-          "code": "BHS"
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
         },
         {
-          "entity": "Bahrain",
-          "code": "BHR"
+          "entity": "Argentina",
+          "code": "ARG"
         },
         {
-          "entity": "Bangladesh",
-          "code": "BGD"
-        },
-        {
-          "entity": "Belize",
-          "code": "BLZ"
+          "entity": "Armenia",
+          "code": "ARM"
         }
       ],
       "geographic-region": [
-        {
-          "entity": "Africa (WHO)",
-          "code": "WHO_AFR"
-        },
         {
           "entity": "Central African Republic",
           "code": "CAF"
         },
         {
-          "entity": "Europe (WHO)",
-          "code": "WHO_EUR"
+          "entity": "East Asia and Pacific (WB)",
+          "code": "WB_EAP"
+        },
+        {
+          "entity": "Europe and Central Asia (WB)",
+          "code": "WB_ECA"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and Caribbean (WB)",
+          "code": "WB_LAC"
+        },
+        {
+          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
+          "code": "WB_MENAP"
+        },
+        {
+          "entity": "North America (WB)",
+          "code": "WB_NA"
         },
         {
           "entity": "South Africa",
           "code": "ZAF"
-        },
-        {
-          "entity": "South-East Asia (WHO)",
-          "code": "WHO_SEAR"
-        }
-      ],
-      "other-geographic-code": [
-        {
-          "entity": "Americas (WHO)",
-          "code": "WHO_AMR"
-        },
-        {
-          "entity": "Eastern Mediterranean (WHO)",
-          "code": "WHO_EMR"
-        },
-        {
-          "entity": "Western Pacific (WHO)",
-          "code": "WHO_WPAC"
         }
       ],
       "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
         {
           "entity": "World",
           "code": "OWID_WRL"
@@ -5110,43 +5437,22 @@
     ]
   },
   {
-    "slug": "tourism-gdp-proportion-of-total-gdp",
-    "title": "Tourism contribution to GDP",
-    "url": "https://ourworldindata.org/grapher/tourism-gdp-proportion-of-total-gdp",
+    "slug": "traded-energy-share-domestic",
+    "title": "Energy embedded in traded goods as a share of domestic energy",
+    "url": "https://ourworldindata.org/grapher/traded-energy-share-domestic",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Tourism contribution to GDP",
-      "World region according to OWID"
+      "Net energy embedded in traded goods as a share of domestic energy use"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 1228,
-      "geographic-region": 15
+      "iso3-country-or-territory": 1087,
+      "geographic-region": 26
     },
     "entity_examples": {
       "iso3-country-or-territory": [
-        {
-          "entity": "Albania",
-          "code": "ALB"
-        },
-        {
-          "entity": "Algeria",
-          "code": "DZA"
-        },
-        {
-          "entity": "Antigua and Barbuda",
-          "code": "ATG"
-        },
-        {
-          "entity": "Argentina",
-          "code": "ARG"
-        },
-        {
-          "entity": "Aruba",
-          "code": "ABW"
-        },
         {
           "entity": "Australia",
           "code": "AUS"
@@ -5156,8 +5462,28 @@
           "code": "AUT"
         },
         {
-          "entity": "Azerbaijan",
-          "code": "AZE"
+          "entity": "Belgium",
+          "code": "BEL"
+        },
+        {
+          "entity": "Brazil",
+          "code": "BRA"
+        },
+        {
+          "entity": "Bulgaria",
+          "code": "BGR"
+        },
+        {
+          "entity": "Canada",
+          "code": "CAN"
+        },
+        {
+          "entity": "China",
+          "code": "CHN"
+        },
+        {
+          "entity": "Croatia",
+          "code": "HRV"
         }
       ],
       "geographic-region": [
@@ -5174,15 +5500,15 @@
     ]
   },
   {
-    "slug": "universal-right-to-vote-in-practice",
-    "title": "Universal right to vote in practice",
-    "url": "https://ourworldindata.org/grapher/universal-right-to-vote-in-practice",
+    "slug": "universal-suffrage-lexical",
+    "title": "Universal right to vote",
+    "url": "https://ourworldindata.org/grapher/universal-suffrage-lexical",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "Universal right to vote in practice"
+      "Universal right to vote"
     ],
     "entity_counts": {
       "iso3-country-or-territory": 32158,
@@ -5312,22 +5638,20 @@
     ]
   },
   {
-    "slug": "water-basins-cooperation-plan",
-    "title": "Percentage of shared water basins managed by international cooperation",
-    "url": "https://ourworldindata.org/grapher/water-basins-cooperation-plan",
+    "slug": "water-productivity",
+    "title": "Water productivity, GDP per cubic meter of freshwater withdrawal",
+    "url": "https://ourworldindata.org/grapher/water-productivity",
     "status": "contains-regional-entities",
     "columns": [
       "Entity",
       "Code",
       "Year",
-      "All basins (rivers, lakes & aquifers)",
-      "Aquifers",
-      "River and lake basins"
+      "Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)"
     ],
     "entity_counts": {
-      "iso3-country-or-territory": 331,
-      "geographic-region": 3,
-      "statistical-aggregate": 3
+      "iso3-country-or-territory": 6047,
+      "geographic-region": 466,
+      "statistical-aggregate": 268
     },
     "entity_examples": {
       "iso3-country-or-territory": [
@@ -5344,12 +5668,12 @@
           "code": "DZA"
         },
         {
-          "entity": "Andorra",
-          "code": "AND"
-        },
-        {
           "entity": "Angola",
           "code": "AGO"
+        },
+        {
+          "entity": "Antigua and Barbuda",
+          "code": "ATG"
         },
         {
           "entity": "Argentina",
@@ -5360,17 +5684,61 @@
           "code": "ARM"
         },
         {
-          "entity": "Austria",
-          "code": "AUT"
+          "entity": "Australia",
+          "code": "AUS"
         }
       ],
       "geographic-region": [
+        {
+          "entity": "Central African Republic",
+          "code": "CAF"
+        },
+        {
+          "entity": "East Asia and Pacific (WB)",
+          "code": "WB_EAP"
+        },
+        {
+          "entity": "Europe and Central Asia (WB)",
+          "code": "WB_ECA"
+        },
+        {
+          "entity": "European Union (27)",
+          "code": "OWID_EU27"
+        },
+        {
+          "entity": "Latin America and Caribbean (WB)",
+          "code": "WB_LAC"
+        },
+        {
+          "entity": "Middle East, North Africa, Afghanistan and Pakistan (WB)",
+          "code": "WB_MENAP"
+        },
+        {
+          "entity": "North America (WB)",
+          "code": "WB_NA"
+        },
         {
           "entity": "South Africa",
           "code": "ZAF"
         }
       ],
       "statistical-aggregate": [
+        {
+          "entity": "High-income countries",
+          "code": "OWID_HIC"
+        },
+        {
+          "entity": "Low-income countries",
+          "code": "OWID_LIC"
+        },
+        {
+          "entity": "Lower-middle-income countries",
+          "code": "OWID_LMC"
+        },
+        {
+          "entity": "Upper-middle-income countries",
+          "code": "OWID_UMC"
+        },
         {
           "entity": "World",
           "code": "OWID_WRL"

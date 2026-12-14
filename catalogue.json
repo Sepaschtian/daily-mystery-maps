@@ -301,6 +301,16 @@
     ]
   },
   {
+    "slug": "age-of-liberal-democracy-row",
+    "title": "Age of liberal democracy",
+    "subtitle": "Classification by Lührmann et al. (2018) based on expert estimates by V-Dem. Liberal democracies are political systems that hold meaningful, free and fair, and multi-party elections, and their citizens have further individual rights, are equal before the law, and the legislature and the courts constrain the executive.",
+    "url": "https://ourworldindata.org/grapher/age-of-liberal-democracy-row",
+    "availableTabs": [
+      "Table",
+      "WorldMap"
+    ]
+  },
+  {
     "slug": "age-standardized-deaths-from-all-causes",
     "title": "Annual death rate from all causes",
     "subtitle": "The estimated annual death rate from all causes per 100,000 people.",
@@ -352,6 +362,18 @@
     "title": "Share of agricultural land which is irrigated",
     "subtitle": "The percentage of total agricultural land area which is irrigated (i.e. purposely provided with water), including land irrigated by controlled flooding. Agricultural land is the combination of crop (arable) and grazing land.",
     "url": "https://ourworldindata.org/grapher/agricultural-land-irrigation",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "agricultural-output-dollars",
+    "title": "Agricultural output",
+    "subtitle": "Total agricultural output is the sum of crop and livestock products. This data is expressed in US dollars. It is adjusted for inflation but does not account for differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/agricultural-output-dollars",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -517,7 +539,7 @@
   {
     "slug": "annual-area-burnt-by-wildfires",
     "title": "Annual area burnt by wildfires",
-    "subtitle": "Area burnt by wildfires in hectares. The 2026 data is incomplete and was last updated 23 November 2026.",
+    "subtitle": "Area burnt by wildfires in hectares. The 2026 data is incomplete and was last updated 10 December 2026.",
     "url": "https://ourworldindata.org/grapher/annual-area-burnt-by-wildfires",
     "availableTabs": [
       "Table",
@@ -528,7 +550,7 @@
   {
     "slug": "annual-area-burnt-per-wildfire",
     "title": "Average area burnt per wildfire",
-    "subtitle": "Average area burnt per wildfire, in hectares. The 2026 data is incomplete and was last updated 23 November 2026.",
+    "subtitle": "Average area burnt per wildfire, in hectares. The 2026 data is incomplete and was last updated 10 December 2026.",
     "url": "https://ourworldindata.org/grapher/annual-area-burnt-per-wildfire",
     "availableTabs": [
       "Table",
@@ -539,7 +561,7 @@
   {
     "slug": "annual-carbon-dioxide-emissions",
     "title": "Annual CO₂ emissions from wildfires",
-    "subtitle": "Carbon dioxide released by wildfires in tonnes. The 2026 data is incomplete and was last updated 23 November 2026.",
+    "subtitle": "Carbon dioxide released by wildfires in tonnes. The 2026 data is incomplete and was last updated 10 December 2026.",
     "url": "https://ourworldindata.org/grapher/annual-carbon-dioxide-emissions",
     "availableTabs": [
       "Table",
@@ -690,6 +712,18 @@
     ]
   },
   {
+    "slug": "annual-gdp-growth",
+    "title": "Annual GDP growth",
+    "subtitle": "Annual percent change in gross domestic product. This data is adjusted for inflation.",
+    "url": "https://ourworldindata.org/grapher/annual-gdp-growth",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "annual-healthcare-expenditure-per-capita",
     "title": "Total health spending per person",
     "subtitle": "The sum of public and private annual health expenditure per person. This data is adjusted for differences in living costs between countries, but it is not adjusted for inflation.",
@@ -710,6 +744,17 @@
       "Table",
       "WorldMap",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "annual-number-of-fires",
+    "title": "Annual number of wildfires",
+    "subtitle": "Number of wildfires. The 2026 data is incomplete and was last updated 10 December 2026.",
+    "url": "https://ourworldindata.org/grapher/annual-number-of-fires",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
     ]
   },
   {
@@ -739,7 +784,7 @@
   {
     "slug": "annual-pm25-emissions-from-wildfires",
     "title": "Annual PM2.5 emissions from wildfires",
-    "subtitle": "PM2.5 emissions represent the quantity of fine particulate matter (diameter less than 2.5 micrometers) released by wildfires, in tonnes. The 2026 data is incomplete and was last updated 23 November 2026.",
+    "subtitle": "PM2.5 emissions represent the quantity of fine particulate matter (diameter less than 2.5 micrometers) released by wildfires, in tonnes. The 2026 data is incomplete and was last updated 10 December 2026.",
     "url": "https://ourworldindata.org/grapher/annual-pm25-emissions-from-wildfires",
     "availableTabs": [
       "Table",
@@ -781,6 +826,17 @@
       "WorldMap",
       "LineChart",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "annual-space-visits",
+    "title": "Human visits to space per year",
+    "subtitle": "",
+    "url": "https://ourworldindata.org/grapher/annual-space-visits",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
     ]
   },
   {
@@ -983,6 +1039,18 @@
     ]
   },
   {
+    "slug": "asthma-prevalence",
+    "title": "Prevalence of asthma",
+    "subtitle": "The share of the population with asthma. Prevalence is age-standardized so accounts for changes in the age structure of a population over time and between countries.",
+    "url": "https://ourworldindata.org/grapher/asthma-prevalence",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "augmented-human-development-index",
     "title": "Augmented Human Development Index",
     "subtitle": "The Augmented Human Development Index (AHDI) is a summary measure of achievement in four key dimensions of human development: a long and healthy life, being knowledgeable, being free and having a decent standard of living.",
@@ -1009,6 +1077,18 @@
     ]
   },
   {
+    "slug": "autopsy-rate",
+    "title": "Autopsy rate",
+    "subtitle": "The share of all deaths for which an autopsy was performed. Autopsies may be used to determine the cause of sudden deaths; when there is a lack of doctors and nurses, medical records, or death certificate training; or for other legal or cultural reasons.",
+    "url": "https://ourworldindata.org/grapher/autopsy-rate",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "availability-of-unemployment-estimates-by-source-ilo",
     "title": "Availability of unemployment estimates by source",
     "subtitle": "Availability and agreement between countries' national estimates of unemployment rates and the International Labour Organization (ILO) modeled estimates.",
@@ -1017,6 +1097,31 @@
       "Table",
       "WorldMap",
       "Swimlane"
+    ]
+  },
+  {
+    "slug": "average-annual-surface-temperature",
+    "title": "Average annual surface temperature",
+    "subtitle": "Temperature of the air measured 2 meters above the ground, encompassing land, sea, and in-land water surfaces.",
+    "url": "https://ourworldindata.org/grapher/average-annual-surface-temperature",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "SlopeChart"
+    ]
+  },
+  {
+    "slug": "average-exposure-pm25-pollution",
+    "title": "Average annual exposure to PM2.5 air pollution",
+    "subtitle": "The average level of exposure of the population to suspended particles less than 2.5 microns in diameter, which are capable of penetrating deep into the respiratory tract and damaging health. This is measured in micrograms per cubic meter.",
+    "url": "https://ourworldindata.org/grapher/average-exposure-pm25-pollution",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -1042,6 +1147,18 @@
       "LineChart",
       "DiscreteBar",
       "SlopeChart"
+    ]
+  },
+  {
+    "slug": "average-height-of-men-by-year-of-birth",
+    "title": "Average height of men by year of birth",
+    "subtitle": "Heights by birth decade and country, both before and after 1800.",
+    "url": "https://ourworldindata.org/grapher/average-height-of-men-by-year-of-birth",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -1128,13 +1245,27 @@
     ]
   },
   {
-    "slug": "banning-of-chick-culling",
-    "title": "Which countries have banned chick culling?",
-    "subtitle": "Chick culling is the routine killing of newly hatched male chicks, which cannot lay eggs and are of no commercial value to the egg industry.",
-    "url": "https://ourworldindata.org/grapher/banning-of-chick-culling",
+    "slug": "avocado-production",
+    "title": "Avocado production",
+    "subtitle": "Measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/avocado-production",
     "availableTabs": [
       "Table",
-      "WorldMap"
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "banana-production",
+    "title": "Banana production",
+    "subtitle": "",
+    "url": "https://ourworldindata.org/grapher/banana-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -1264,6 +1395,18 @@
     "title": "Biweekly confirmed COVID-19 cases",
     "subtitle": "Biweekly confirmed cases refer to the cumulative number of confirmed cases over the previous two weeks.",
     "url": "https://ourworldindata.org/grapher/biweekly-confirmed-covid-19-cases",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "biweekly-covid-deaths",
+    "title": "Biweekly confirmed COVID-19 deaths",
+    "subtitle": "Cumulative number of confirmed deaths over the previous two weeks. Due to varying protocols and challenges in the attribution of the cause of death, the number of confirmed deaths may not accurately represent the true number of deaths caused by COVID-19.",
+    "url": "https://ourworldindata.org/grapher/biweekly-covid-deaths",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -1432,6 +1575,18 @@
     ]
   },
   {
+    "slug": "cancer-incidence",
+    "title": "Cancer incidence rate",
+    "subtitle": "Estimated number of new cancer cases per 100,000 people, in a given year.",
+    "url": "https://ourworldindata.org/grapher/cancer-incidence",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "capture-fishery-production",
     "title": "Capture fishery production",
     "subtitle": "Capture (wild) fishery production does not include seafood produced from fish farming (aquaculture).",
@@ -1578,6 +1733,18 @@
       "Table",
       "WorldMap",
       "Swimlane"
+    ]
+  },
+  {
+    "slug": "cereal-production",
+    "title": "Cereal production",
+    "subtitle": "Cereal production is measured in tonnes, and represents the total of all cereal crops including maize, wheat, rice, barley, rye, millet and others.",
+    "url": "https://ourworldindata.org/grapher/cereal-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -1990,6 +2157,33 @@
     ]
   },
   {
+    "slug": "chocolate-consumption-per-person",
+    "title": "Cocoa bean consumption per person",
+    "subtitle": "Shown is the per capita supply of cocoa and products at the consumer level. This does not account for consumer waste.",
+    "url": "https://ourworldindata.org/grapher/chocolate-consumption-per-person",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "civil-society-participation-index",
+    "title": "Civil Society Participation Index",
+    "subtitle": "Data by V-Dem. Expert estimates of the extent to which citizens are active in diverse organizations which choose and influence policy-makers. The index ranges from 0 to 1 (most active).",
+    "url": "https://ourworldindata.org/grapher/civil-society-participation-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
     "slug": "co-emissions-embedded-in-global-trade",
     "title": "CO₂ emissions embedded in trade",
     "subtitle": "Net import-export balance in tonnes of CO₂ per year. Positive values (red) represent net importers of CO₂. Negative values (blue) represent net exporters of CO₂.",
@@ -2026,6 +2220,18 @@
     ]
   },
   {
+    "slug": "co2-emissions-transport",
+    "title": "CO₂ emissions from transport",
+    "subtitle": "Emissions are measured in tonnes. Domestic aviation and shipping emissions are included at the national level. International aviation and shipping emissions are included only at the global level.",
+    "url": "https://ourworldindata.org/grapher/co2-emissions-transport",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "co2-intensity",
     "title": "Carbon intensity: CO₂ emissions per dollar of GDP",
     "subtitle": "Kilograms of CO₂ emitted per dollar of GDP. Fossil fuel and industry emissions are included. Land-use change emissions are not included. GDP data is adjusted for inflation and differences in living costs between countries.",
@@ -2050,6 +2256,18 @@
     ]
   },
   {
+    "slug": "co2-land-use-per-capita",
+    "title": "Annual CO₂ emissions from land-use change per capita",
+    "subtitle": "Emissions from land-use change can be positive or negative depending on whether these changes emit (positive) or sequester (negative) carbon.",
+    "url": "https://ourworldindata.org/grapher/co2-land-use-per-capita",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "coal-phase-out-timeline",
     "title": "When will countries phase out coal power?",
     "subtitle": "This measures pledges to phase out coal from the electricity mix.",
@@ -2057,6 +2275,18 @@
     "availableTabs": [
       "Table",
       "WorldMap"
+    ]
+  },
+  {
+    "slug": "cocoa-bean-production",
+    "title": "Cocoa bean production",
+    "subtitle": "Cocoa bean production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/cocoa-bean-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -2192,6 +2422,18 @@
     "title": "Per capita consumption-based CO₂ emissions",
     "subtitle": "Consumption-based emissions are national emissions that have been adjusted for trade. It's production-based emissions minus emissions embedded in exports, plus emissions embedded in imports.",
     "url": "https://ourworldindata.org/grapher/consumption-co2-per-capita",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "consumption-per-smoker-per-day",
+    "title": "Daily cigarette consumption per smoker",
+    "subtitle": "Average cigarette consumption per smoker per day (all ages and both sexes combined).",
+    "url": "https://ourworldindata.org/grapher/consumption-per-smoker-per-day",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -2480,6 +2722,18 @@
     ]
   },
   {
+    "slug": "covid-containment-and-health-index",
+    "title": "COVID-19 Containment and Health Index",
+    "subtitle": "This is a composite measure based on thirteen policy response indicators including school closures, workplace closures, travel bans, testing policy, contact tracing, face coverings, and vaccine policy rescaled to a value from 0 to 100 (100 = strictest). If policies vary at the subnational level, the index is shown as the response level of the strictest sub-region.",
+    "url": "https://ourworldindata.org/grapher/covid-containment-and-health-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "covid-icu-patients-per-million",
     "title": "Number of COVID-19 patients in ICU per million",
     "subtitle": "",
@@ -2593,6 +2847,30 @@
       "WorldMap",
       "LineChart",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "cumulative-covid-vaccinations",
+    "title": "Total COVID-19 vaccine doses administered",
+    "subtitle": "All doses, including boosters, are counted individually.",
+    "url": "https://ourworldindata.org/grapher/cumulative-covid-vaccinations",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "cumulative-death-rates-in-armed-conflicts",
+    "title": "Death rates in armed conflicts based on where they occurred, 1989-2025",
+    "subtitle": "Deaths of combatants and civilians due to fighting, per 100,000 people of the population in 1989. Included are all armed conflicts that were ongoing over that time.",
+    "url": "https://ourworldindata.org/grapher/cumulative-death-rates-in-armed-conflicts",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "DiscreteBar",
+      "Marimekko"
     ]
   },
   {
@@ -2723,6 +3001,16 @@
       "WorldMap",
       "LineChart",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "daily-meat-consumption-per-person",
+    "title": "Daily meat consumption per person",
+    "subtitle": "Daily meat consumption is shown relative to the expected EU average of 165g per person in 2030. This projection comes from the livestock antibiotic scenarios from Van Boeckel et al. (2017).",
+    "url": "https://ourworldindata.org/grapher/daily-meat-consumption-per-person",
+    "availableTabs": [
+      "Table",
+      "WorldMap"
     ]
   },
   {
@@ -3293,6 +3581,18 @@
     ]
   },
   {
+    "slug": "deaths-from-infectious-diseases",
+    "title": "Deaths from infectious diseases",
+    "subtitle": "Estimated annual number of deaths from HIV/AIDS, diarrhea, malaria, respiratory infections, and all other infectious diseases.",
+    "url": "https://ourworldindata.org/grapher/deaths-from-infectious-diseases",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "deaths-from-one-sided-violence",
     "title": "Deaths from one-sided violence based on where they occurred",
     "subtitle": "Included are deaths of civilians from one-sided violence that was ongoing that year.",
@@ -3539,6 +3839,17 @@
     ]
   },
   {
+    "slug": "diabetes-prevalence",
+    "title": "Share of people with diabetes",
+    "subtitle": "The share of people aged 20-79 who have type I or type II diabetes. Diabetes is both a major chronic disease and a risk factor for complications such as cardiovascular and kidney disease.",
+    "url": "https://ourworldindata.org/grapher/diabetes-prevalence",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "diarrheal-disease-death-rates",
     "title": "Diarrheal diseases death rate",
     "subtitle": "Estimated annual number of deaths from diarrheal diseases per 100,000 people.",
@@ -3647,6 +3958,20 @@
     ]
   },
   {
+    "slug": "domestic-policy-free-from-interference-of-other-states-score",
+    "title": "Domestic Policy Free from Interference of other States Score",
+    "subtitle": "Expert estimates by V-Dem. International treaties, organizations, and confederations not considered if the state negotiated its entry and is free to exit. International market forces and transnational corporations not considered. Higher scores mean more freedom. A score of 0 is approximately the average across all countries and years.",
+    "url": "https://ourworldindata.org/grapher/domestic-policy-free-from-interference-of-other-states-score",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart"
+    ]
+  },
+  {
     "slug": "donated-official-development-assistance-grants-for-poverty-reduction",
     "title": "Share of gross national income donated toward poverty reduction",
     "subtitle": "Bilateral official development assistance grants that focus on poverty reduction.",
@@ -3667,6 +3992,17 @@
       "Table",
       "WorldMap",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "earthquake-deaths",
+    "title": "Deaths from earthquakes",
+    "subtitle": "Includes direct deaths from the event plus those from secondary impacts, such as a tsunami triggered by an earthquake. Due to data availability, recent data will be more complete than older historical estimates.",
+    "url": "https://ourworldindata.org/grapher/earthquake-deaths",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
     ]
   },
   {
@@ -3726,6 +4062,21 @@
       "Table",
       "WorldMap",
       "Swimlane"
+    ]
+  },
+  {
+    "slug": "elected-political-leaders-index",
+    "title": "Elected Political Leaders Index",
+    "subtitle": "Data by V-Dem. It measures the extent to which broad elections choose the chief executive and the legislature. The index ranges from 0 to 1 (chief executive and entire legislature elected).",
+    "url": "https://ourworldindata.org/grapher/elected-political-leaders-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
     ]
   },
   {
@@ -3929,6 +4280,19 @@
     ]
   },
   {
+    "slug": "estimated-share-people-generative-ai",
+    "title": "Estimated share of working-age adults who use generative AI",
+    "subtitle": "Share of the population aged 15–64 who used a generative AI website or app during the reported period. Estimated from anonymized usage data on Microsoft platforms, scaled up to represent each country's working-age population.",
+    "url": "https://ourworldindata.org/grapher/estimated-share-people-generative-ai",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "DiscreteBar",
+      "Dumbbell",
+      "ScatterPlot"
+    ]
+  },
+  {
     "slug": "european-overseas-colonies-and-their-colonizers",
     "title": "European overseas colonies and their colonizers over time",
     "subtitle": "Only countries that are independent today are considered. Current country borders are used across time.",
@@ -4091,6 +4455,19 @@
       "WorldMap",
       "LineChart",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "external-balance-on-goods-and-services-as-a-percent-of-gdp",
+    "title": "External balance on goods and services as a percent of GDP",
+    "subtitle": "Exports of goods and services minus imports of goods and services divided by gross domestic product, expressed as a percentage.",
+    "url": "https://ourworldindata.org/grapher/external-balance-on-goods-and-services-as-a-percent-of-gdp",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "SlopeChart"
     ]
   },
   {
@@ -4321,6 +4698,20 @@
     ]
   },
   {
+    "slug": "foreign-aid-and-investments-given",
+    "title": "Foreign aid and investments given",
+    "subtitle": "Net sum of official development assistance (ODA), private flows, and other official flows. This data is expressed in US dollars and adjusted for inflation.",
+    "url": "https://ourworldindata.org/grapher/foreign-aid-and-investments-given",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart"
+    ]
+  },
+  {
     "slug": "foreign-aid-and-investments-received",
     "title": "Foreign aid and investments received",
     "subtitle": "Net sum of official development assistance (ODA), private flows, and other official flows. This data is expressed in US dollars and adjusted for inflation.",
@@ -4481,6 +4872,20 @@
     ]
   },
   {
+    "slug": "foreign-policy-free-from-interference-of-other-states-score",
+    "title": "Foreign Policy Free from Interference of other States Score",
+    "subtitle": "Expert estimates by V-Dem. International treaties, organizations, and confederations not considered if the state negotiated its entry and is free to exit. International market forces and transnational corporations not considered. Higher scores mean more freedom. A score of 0 is approximately the average across all countries and years.",
+    "url": "https://ourworldindata.org/grapher/foreign-policy-free-from-interference-of-other-states-score",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart"
+    ]
+  },
+  {
     "slug": "forest-area-as-share-of-land-area",
     "title": "Share of land covered by forest",
     "subtitle": "Forest area includes land with natural or planted groups of trees at least five meters tall, excluding those in agricultural systems.",
@@ -4619,10 +5024,73 @@
     ]
   },
   {
+    "slug": "freedom-score-fh",
+    "title": "Freedom Score",
+    "subtitle": "Data by Freedom House. The score captures the extent of free and fair elections, political pluralism and participation, a functioning government, freedom of expression and association, the rule of law, and personal autonomy. Higher scores indicate more freedom.",
+    "url": "https://ourworldindata.org/grapher/freedom-score-fh",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
     "slug": "freshwater-withdrawals-as-a-share-of-internal-resources",
     "title": "Freshwater withdrawals as a share of internal resources",
     "subtitle": "Freshwater withdrawals refer to total water withdrawals from agriculture, industry and municipal/domestic uses. Withdrawals can exceed 100% of total renewable resources where extraction from non-renewable aquifers or desalination plants is considerable.",
     "url": "https://ourworldindata.org/grapher/freshwater-withdrawals-as-a-share-of-internal-resources",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "fruit-consumption-per-capita",
+    "title": "Fruit consumption per capita",
+    "subtitle": "Average fruit consumption per person, measured in kilograms per year.",
+    "url": "https://ourworldindata.org/grapher/fruit-consumption-per-capita",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "future-life-expectancy-projections",
+    "title": "Life expectancy at birth, projections",
+    "subtitle": "The period life expectancy is the age to which a newborn can expect to live, if age-specific mortality rates in the current year were to stay the same throughout their life. Future projections are based on the UN's medium scenario.",
+    "url": "https://ourworldindata.org/grapher/future-life-expectancy-projections",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "gdp-maddison-project-database",
+    "title": "Gross domestic product (GDP)",
+    "subtitle": "This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/gdp-maddison-project-database",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "gdp-penn-world-table",
+    "title": "Gross domestic product (GDP)",
+    "subtitle": "This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/gdp-penn-world-table",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -4700,6 +5168,18 @@
     "title": "GDP per capita",
     "subtitle": "This data is expressed in US dollars. It is adjusted for inflation but does not account for differences in living costs between countries.",
     "url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank-constant-usd",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "gdp-per-person-employed-constant-ppp",
+    "title": "GDP per employed person",
+    "subtitle": "Gross domestic product (GDP) divided by the total number of people employed in the economy. This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/gdp-per-person-employed-constant-ppp",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -4802,17 +5282,6 @@
     ]
   },
   {
-    "slug": "gender-of-chief-executive",
-    "title": "Gender of the chief executive",
-    "subtitle": "\"Chief executive\" is defined here as the head of state or the head of government, whoever has more power over the appointment and dismissal of cabinet ministers.",
-    "url": "https://ourworldindata.org/grapher/gender-of-chief-executive",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "Swimlane"
-    ]
-  },
-  {
     "slug": "gender-ratios-for-mean-years-of-schooling",
     "title": "Average years of schooling, adjusted gender parity index",
     "subtitle": "An adjusted gender parity index of 1 indicates equal average years of schooling between men and women. Values below 1 favor men, and above 1 favor women.",
@@ -4857,6 +5326,17 @@
       "Table",
       "WorldMap",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "global-precipitation-anomaly",
+    "title": "Precipitation anomalies",
+    "subtitle": "The difference in a specific year's total precipitation — rain and snow — from the 1991–2020 average, measured in millimeters, excluding fog and dew. Negative numbers indicate drier-than-average years.",
+    "url": "https://ourworldindata.org/grapher/global-precipitation-anomaly",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
     ]
   },
   {
@@ -4921,6 +5401,18 @@
     ]
   },
   {
+    "slug": "gross-national-income-per-capita-worldbank",
+    "title": "Gross national income (GNI) per capita",
+    "subtitle": "Gross national income (GNI) measures the total income earned by residents of a country, including income earned abroad. This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/gross-national-income-per-capita-worldbank",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "gross-public-sector-debt-as-a-proportion-of-gdp",
     "title": "Gross public sector debt as a share of gross domestic product",
     "subtitle": "Gross public sector debt includes debt securities, loans, special drawing rights and currency. It is given as a proportion of GDP.",
@@ -4980,6 +5472,18 @@
     ]
   },
   {
+    "slug": "health-expenditure-and-financing-per-capita",
+    "title": "Health spending per capita",
+    "subtitle": "Health expenditure includes all financing schemes and covers all aspects of healthcare. This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/health-expenditure-and-financing-per-capita",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "health-expenditure-government-expenditure",
     "title": "Health spending as a share of total government spending",
     "subtitle": "Domestic general government health expenditure expressed as a percentage of total expenditure of the general government.",
@@ -4999,6 +5503,18 @@
     "availableTabs": [
       "Table",
       "WorldMap"
+    ]
+  },
+  {
+    "slug": "healthy-life-expectancy-at-birth",
+    "title": "Healthy life expectancy",
+    "subtitle": "The estimated average number of years lived free from disability or disease burden. This is based on period life expectancy, after adjusting for the number of years lived in less than \"full health\" due to disease and/or injury.",
+    "url": "https://ourworldindata.org/grapher/healthy-life-expectancy-at-birth",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -5132,6 +5648,36 @@
     ]
   },
   {
+    "slug": "homicide-rates-from-firearms",
+    "title": "Homicide rate from firearms",
+    "subtitle": "Homicide rate from firearms, measured as the number of deaths per 100,000 people.",
+    "url": "https://ourworldindata.org/grapher/homicide-rates-from-firearms",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
+    "slug": "homicides-by-firearm",
+    "title": "Homicides by firearm",
+    "subtitle": "Annual number of deaths from homicides where the weapon used was a firearm.",
+    "url": "https://ourworldindata.org/grapher/homicides-by-firearm",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
     "slug": "homicides-ihme",
     "title": "Homicides",
     "subtitle": "Annual number of homicides.",
@@ -5159,6 +5705,18 @@
       "Dumbbell",
       "SlopeChart",
       "Marimekko"
+    ]
+  },
+  {
+    "slug": "hospital-beds-per-1000-people",
+    "title": "Hospital beds per 1,000 people",
+    "subtitle": "Hospital beds include inpatient beds available in public, private, general, and specialized hospitals and rehabilitation centers. In most cases beds for both acute and chronic care are included.",
+    "url": "https://ourworldindata.org/grapher/hospital-beds-per-1000-people",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -5393,6 +5951,17 @@
     ]
   },
   {
+    "slug": "income-share-top-1-before-tax-wid-extrapolations",
+    "title": "Income share of the richest 1% (before tax)",
+    "subtitle": "The share of income received by the richest 1% of the population. Income here is measured before taxes and benefits. The dotted lines represent extrapolations due to limited data availability.",
+    "url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart"
+    ]
+  },
+  {
     "slug": "income-small-scale-food-producers",
     "title": "Average income of small-scale food producers",
     "subtitle": "This data is adjusted for inflation and differences in living costs between countries. In some countries small-scale food producers are running at a loss, this is reflected as a negative income.",
@@ -5547,6 +6116,18 @@
     "title": "Inflation of consumer prices",
     "subtitle": "Annual changes in the cost to the average consumer of acquiring a set basket of goods and services. This measure is used to track changes in living costs over time.",
     "url": "https://ourworldindata.org/grapher/inflation-of-consumer-prices",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "influenza-vaccination-rate-elderly-oecd",
+    "title": "Flu vaccination coverage in the over-65's",
+    "subtitle": "Share of people aged over 65 who received an annual influenza vaccine.",
+    "url": "https://ourworldindata.org/grapher/influenza-vaccination-rate-elderly-oecd",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -5983,43 +6564,6 @@
     ]
   },
   {
-    "slug": "legal-frameworks-gender-equality-within-marriage-and-family",
-    "title": "Legal frameworks addressing gender equality within marriage and family",
-    "subtitle": "A higher percentage indicates stronger legislation.",
-    "url": "https://ourworldindata.org/grapher/legal-frameworks-gender-equality-within-marriage-and-family",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "LineChart",
-      "Marimekko"
-    ]
-  },
-  {
-    "slug": "legal-frameworks-regarding-violence-against-women",
-    "title": "Legal frameworks addressing violence against women",
-    "subtitle": "A higher percentage indicates stronger legislation.",
-    "url": "https://ourworldindata.org/grapher/legal-frameworks-regarding-violence-against-women",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "LineChart",
-      "Dumbbell",
-      "Marimekko"
-    ]
-  },
-  {
-    "slug": "legally-recognized-rights-to-land",
-    "title": "Share of adults with legal documentation of their rights to land",
-    "subtitle": "The proportion of the total adult population with secure tenure rights to land, recognized with legal documentation.",
-    "url": "https://ourworldindata.org/grapher/legally-recognized-rights-to-land",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "DiscreteBar",
-      "Marimekko"
-    ]
-  },
-  {
     "slug": "legislation-domestic-violence",
     "title": "Is there a law specifically on domestic violence?",
     "subtitle": "“Yes” means a law specifically on domestic violence sets criminal penalties for it or lets victims get protection orders.",
@@ -6028,6 +6572,21 @@
       "Table",
       "WorldMap",
       "Swimlane"
+    ]
+  },
+  {
+    "slug": "legislative-constraints-on-the-executive-index",
+    "title": "Legislative Checks on Government Index",
+    "subtitle": "Data by V-Dem. Expert estimates of the extent to which the legislature and government agencies can question, investigate, and oversee the executive. The index ranges from 0 to 1 (most constrained).",
+    "url": "https://ourworldindata.org/grapher/legislative-constraints-on-the-executive-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
     ]
   },
   {
@@ -6052,19 +6611,6 @@
     "availableTabs": [
       "Table",
       "WorldMap"
-    ]
-  },
-  {
-    "slug": "level-of-national-compliance-with-labor-rights",
-    "title": "Level of national compliance with labor rights",
-    "subtitle": "The indicator has a range from 0 to 10, with 0 being the best possible score (indicating higher levels of compliance with fundamental rights at work) and 10 the worst (indicating lower levels of compliance with fundamental rights at work).",
-    "url": "https://ourworldindata.org/grapher/level-of-national-compliance-with-labor-rights",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "LineChart",
-      "Dumbbell",
-      "Marimekko"
     ]
   },
   {
@@ -6104,6 +6650,17 @@
       "Dumbbell",
       "SlopeChart",
       "Marimekko"
+    ]
+  },
+  {
+    "slug": "liberal-democracy-row",
+    "title": "Liberal democracy",
+    "subtitle": "Classification by Lührmann et al. (2018) based on expert estimates by V-Dem. Liberal democracies are political systems that hold meaningful, free and fair, and multi-party elections, and their citizens have further individual rights, are equal before the law, and the legislative and the courts constrain the executive.",
+    "url": "https://ourworldindata.org/grapher/liberal-democracy-row",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "Swimlane"
     ]
   },
   {
@@ -6150,6 +6707,18 @@
     "title": "Life expectancy at birth",
     "subtitle": "The period life expectancy is the age to which a newborn can expect to live, if age-specific mortality rates in the current year were to stay the same throughout their life. Future projections are based on the UN's medium scenario.",
     "url": "https://ourworldindata.org/grapher/life-expectancy-at-birth-including-the-un-projections",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "life-expectancy-at-birth-who-gho",
+    "title": "Life expectancy",
+    "subtitle": "The period life expectancy at birth, in a given year.",
+    "url": "https://ourworldindata.org/grapher/life-expectancy-at-birth-who-gho",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -6314,6 +6883,18 @@
     "title": "Farm machinery per unit of agricultural land",
     "subtitle": "Farm machinery is measured in units of horsepower. This is divided by total agricultural land to give the average machinery use per hectare of agricultural land.",
     "url": "https://ourworldindata.org/grapher/machinery-per-agricultural-land",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "maize-production",
+    "title": "Corn production",
+    "subtitle": "Corn (maize) production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/maize-production",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -6613,6 +7194,19 @@
     ]
   },
   {
+    "slug": "median-income-after-tax-lis",
+    "title": "Median income per year (after tax)",
+    "subtitle": "This data is adjusted for inflation and differences in living costs between countries. Income here is measured after taxes and benefits.",
+    "url": "https://ourworldindata.org/grapher/median-income-after-tax-lis",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "SlopeChart"
+    ]
+  },
+  {
     "slug": "medium-high-level-implementation-of-sustainable-public-procurement",
     "title": "Level of implementation of sustainable procurement policies and  plans",
     "subtitle": "Evaluation of a country’s sustainable public procurement implementation level, scope, and comprehensiveness is scored based on six parameters. These parameters consider the existence of regulatory frameworks, implementation support, monitoring, and the share of products and services purchased sustainably.",
@@ -6722,6 +7316,21 @@
     "title": "Military spending as a share of government spending",
     "subtitle": "Military expenditure divided by government spending, expressed as a percentage. Includes military and civil personnel, operation and maintenance, procurement, military research and development, infrastructure, and aid.",
     "url": "https://ourworldindata.org/grapher/military-expenditure-as-a-share-of-government-spending",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
+    "slug": "military-personnel",
+    "title": "Military personnel",
+    "subtitle": "Number of troops under the command of the national government, intended for use against foreign adversaries, and held ready for combat as of 1 January of the given year.",
+    "url": "https://ourworldindata.org/grapher/military-personnel",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -7079,6 +7688,18 @@
     ]
   },
   {
+    "slug": "natural-resource-rents",
+    "title": "Total natural resource rents",
+    "subtitle": "Natural resources rents are estimated as the difference between the price of a commodity and the average cost of producing it. Total natural resources rents are the sum of oil rents, natural gas rents, coal rents, mineral rents, and forest rents.",
+    "url": "https://ourworldindata.org/grapher/natural-resource-rents",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "neighbors-different-religion",
     "title": "Share who say they would not want neighbors of a different religion",
     "subtitle": "Share of survey respondents who selected \"neighbors of a different religion\" when they were asked: \"On this list are various groups of people. Could you please mention any that you would not like to have as neighbors?\"",
@@ -7155,6 +7776,18 @@
     "title": "New tetanus infection rate",
     "subtitle": "New infections of tetanus are measured per 100,000 people in a given population.",
     "url": "https://ourworldindata.org/grapher/new-infections-with-tetanus",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "new-neonatal-tetanus-cases-per-million",
+    "title": "Annual new cases of neonatal tetanus per million people",
+    "subtitle": "Confirmed neonatal tetanus cases per million.",
+    "url": "https://ourworldindata.org/grapher/new-neonatal-tetanus-cases-per-million",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -7726,6 +8359,18 @@
     ]
   },
   {
+    "slug": "obesity-prevalence-adults-who-gho",
+    "title": "Prevalence rate of obesity in adults",
+    "subtitle": "Estimated prevalence of obesity in adults, based on general population surveys and statistical modeling. Obesity is a risk factor for chronic complications, including cardiovascular disease, and premature death.",
+    "url": "https://ourworldindata.org/grapher/obesity-prevalence-adults-who-gho",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "ocean-research-funding",
     "title": "Ocean science and research funding",
     "subtitle": "The share of gross domestic expenditure on research and development allocated to marine science and research.",
@@ -7809,18 +8454,6 @@
     ]
   },
   {
-    "slug": "overarching-legal-frameworks-regarding-gender-equality",
-    "title": "Legal frameworks addressing gender equality overall",
-    "subtitle": "A higher percentage indicates stronger legislation.",
-    "url": "https://ourworldindata.org/grapher/overarching-legal-frameworks-regarding-gender-equality",
-    "availableTabs": [
-      "Table",
-      "WorldMap",
-      "LineChart",
-      "Marimekko"
-    ]
-  },
-  {
     "slug": "palm-oil-imports",
     "title": "Palm oil imports",
     "subtitle": "",
@@ -7857,6 +8490,18 @@
     ]
   },
   {
+    "slug": "parkinsons-disease-prevalence-ihme",
+    "title": "Parkinson's disease prevalence",
+    "subtitle": "Estimated number of people with Parkinson's disease per 100,000 people.",
+    "url": "https://ourworldindata.org/grapher/parkinsons-disease-prevalence-ihme",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "participation-rate-in-formal-and-non-formal-education-and-training",
     "title": "Participation rate in formal and non-formal education and training",
     "subtitle": "Share of youth and adults aged 15-64, who participated in formal and non-formal education and training in the last 12 months. Non-formal education can take place both within and outside educational institutions.",
@@ -7864,6 +8509,21 @@
     "availableTabs": [
       "Table",
       "WorldMap"
+    ]
+  },
+  {
+    "slug": "participatory-democracy-index",
+    "title": "Participatory Democracy Index",
+    "subtitle": "Data by V-Dem. Expert estimates of the extent of voting rights, the freedom and fairness of elections, freedoms of association and expression, and citizens being able to engage in regional and local government, civil society organizations, and direct democracy. The index ranges from 0 to 1 (most democratic).",
+    "url": "https://ourworldindata.org/grapher/participatory-democracy-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
     ]
   },
   {
@@ -8207,6 +8867,18 @@
     ]
   },
   {
+    "slug": "period-total-fertility-rate",
+    "title": "Total fertility rate: births per woman",
+    "subtitle": "The total fertility rate summarizes the total number of births a woman would have, if she experienced the birth rates seen in women of each age group in one particular year across her childbearing years.",
+    "url": "https://ourworldindata.org/grapher/period-total-fertility-rate",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "pesticide-use-per-hectare-of-cropland",
     "title": "Pesticide use per hectare of cropland",
     "subtitle": "Average pesticide application per unit of cropland, measured in kilograms per hectare.",
@@ -8521,6 +9193,21 @@
     ]
   },
   {
+    "slug": "political-rights-rating-fh",
+    "title": "Political Rights Rating",
+    "subtitle": "Data by Freedom House. It captures the extent of free and fair elections, political pluralism and participation, and a functioning government. Lower ratings indicate more rights.",
+    "url": "https://ourworldindata.org/grapher/political-rights-rating-fh",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
     "slug": "pollution-deaths-from-fossil-fuels",
     "title": "Air pollution deaths from fossil fuels",
     "subtitle": "This measures annual excess mortality from the health impacts of air pollution from fossil fuels.",
@@ -8675,6 +9362,18 @@
     "title": "The share of COVID-19 tests that are positive",
     "subtitle": "DEPRECATED CHART. 7-day rolling average. Comparisons across countries are affected by differences in testing policies and reporting methods.",
     "url": "https://ourworldindata.org/grapher/positive-rate-daily-smoothed",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "potato-production",
+    "title": "Potato production",
+    "subtitle": "Potato production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/potato-production",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -8982,6 +9681,18 @@
       "Dumbbell",
       "SlopeChart",
       "Marimekko"
+    ]
+  },
+  {
+    "slug": "private-investment-in-artificial-intelligence-cset",
+    "title": "Estimated funding raised by privately held AI companies",
+    "subtitle": "Money raised by privately held AI companies through venture capital, private equity, and mergers and acquisitions. This includes CSET's own estimates for deals where the amount wasn't disclosed. Expressed in US dollars, adjusted for inflation.",
+    "url": "https://ourworldindata.org/grapher/private-investment-in-artificial-intelligence-cset",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -9390,6 +10101,18 @@
     ]
   },
   {
+    "slug": "ratio-of-the-literacy-rate-between-young-women-and-men",
+    "title": "Literacy levels among young people, adjusted gender parity index",
+    "subtitle": "An adjusted gender parity index of 1 indicates equality in literacy between men and women aged 15–24, defined as the ability to read and write a short, simple statement about everyday life with understanding. Values below 1 favor men, and above 1 favor women.",
+    "url": "https://ourworldindata.org/grapher/ratio-of-the-literacy-rate-between-young-women-and-men",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "real-gdp-growth",
     "title": "Annual GDP growth",
     "subtitle": "Annual percent change in gross domestic product. This data is adjusted for inflation.",
@@ -9460,6 +10183,16 @@
       "DiscreteBar",
       "SlopeChart",
       "Marimekko"
+    ]
+  },
+  {
+    "slug": "registered-vehicles-per-1000-people",
+    "title": "Registered vehicles per 1,000 people",
+    "subtitle": "Total number of registered vehicles (i.e., vehicles reported to a government agency and given some form of registration) per 1,000 people in each country.",
+    "url": "https://ourworldindata.org/grapher/registered-vehicles-per-1000-people",
+    "availableTabs": [
+      "Table",
+      "WorldMap"
     ]
   },
   {
@@ -9546,6 +10279,18 @@
     "title": "Renewable freshwater resources per capita",
     "subtitle": "Renewable internal freshwater resources flows refer to internal renewable resources (internal river flows and groundwater from rainfall) in the country.",
     "url": "https://ourworldindata.org/grapher/renewable-water-resources-per-capita",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "replacement-fertility-rate",
+    "title": "Replacement-level fertility rate",
+    "subtitle": "The replacement-level fertility rate (the total fertility rate needed to keep the population size stable over time, without migration) is commonly stated to be 2.1. But the level can vary based on the sex ratio, child mortality rates, and other factors.",
+    "url": "https://ourworldindata.org/grapher/replacement-fertility-rate",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -9665,6 +10410,30 @@
     "title": "Revenue from corporate income taxes as a share of GDP",
     "subtitle": "Corporate income taxes include natural resources taxes.",
     "url": "https://ourworldindata.org/grapher/revenue-from-corporate-income-taxes-gdp",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "rice-production",
+    "title": "Rice production",
+    "subtitle": "Rice production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/rice-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "rice-yields",
+    "title": "Rice yields",
+    "subtitle": "Yields are measured in tonnes per hectare.",
+    "url": "https://ourworldindata.org/grapher/rice-yields",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -10294,6 +11063,18 @@
     ]
   },
   {
+    "slug": "share-living-with-less-than-1-int--per-day",
+    "title": "Poverty: Share of population living on less than $1 a day",
+    "subtitle": "This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/share-living-with-less-than-1-int--per-day",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "share-living-with-less-than-10-int--per-day",
     "title": "Poverty: Share of population living on less than $10 a day",
     "subtitle": "This data is adjusted for inflation and differences in living costs between countries.",
@@ -10304,6 +11085,18 @@
       "LineChart",
       "DiscreteBar",
       "Marimekko"
+    ]
+  },
+  {
+    "slug": "share-living-with-less-than-upper-middle-income-poverty-line",
+    "title": "Poverty: Share of population living on less than $8.30 a day",
+    "subtitle": "The poverty line of $8.30 per day is set by the World Bank to be representative of the definitions of poverty adopted in upper-middle-income countries. This data is adjusted for inflation and differences in living costs between countries.",
+    "url": "https://ourworldindata.org/grapher/share-living-with-less-than-upper-middle-income-poverty-line",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -11159,6 +11952,17 @@
     ]
   },
   {
+    "slug": "share-of-population-in-severe-multidimensional-poverty",
+    "title": "Share of population living in severe multidimensional poverty",
+    "subtitle": "Severe multidimensional poverty is defined as being highly deprived in a range of health, education and living standards indicators. Estimates based on the most recent household survey data.",
+    "url": "https://ourworldindata.org/grapher/share-of-population-in-severe-multidimensional-poverty",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "Marimekko"
+    ]
+  },
+  {
     "slug": "share-of-population-living-in-poverty-by-national-poverty-lines",
     "title": "Share of population living below national poverty lines",
     "subtitle": "National poverty headcount ratio is the percentage of the population living below the national poverty lines. National estimates are based on population-weighted subgroup estimates from household surveys.",
@@ -11390,6 +12194,18 @@
     ]
   },
   {
+    "slug": "share-of-the-population-with-a-completed-post-secondary-education",
+    "title": "Share of the population with post-secondary education or higher",
+    "subtitle": "Share of adults aged 25 and older who have completed post-secondary or tertiary education.",
+    "url": "https://ourworldindata.org/grapher/share-of-the-population-with-a-completed-post-secondary-education",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "share-of-the-population-with-access-to-electricity",
     "title": "Share of the population with access to electricity",
     "subtitle": "Access to electricity means having an electricity source that can provide very basic lighting, and charge a phone or power a radio for 4 hours per day.",
@@ -11413,6 +12229,18 @@
     ]
   },
   {
+    "slug": "share-of-the-population-with-completed-tertiary-education",
+    "title": "Share of the population with tertiary education",
+    "subtitle": "Percentage of the population aged 25 to 65 years who have either completed or partially completed tertiary education.",
+    "url": "https://ourworldindata.org/grapher/share-of-the-population-with-completed-tertiary-education",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "share-of-the-population-with-latent-tuberculosis-infection",
     "title": "Share of the population estimated to have prior infection by Mycobacterium tuberculosis",
     "subtitle": "The estimated share of the population who have been previously infected by Mycobacterium tuberculosis. In a fraction of this population, the bacteria can reactivate and cause tuberculosis, months or years later. Estimates come with wide uncertainties due to limited testing for prior infection.",
@@ -11427,12 +12255,24 @@
   {
     "slug": "share-of-the-total-land-area-burnt-by-wildfires-each-year",
     "title": "Share of the total land area burnt by wildfires each year",
-    "subtitle": "The total area consumed by wildfires is recorded for each fire event, even if fires occur in the same location multiple times. The 2026 data is incomplete and was last updated 23 November 2026.",
+    "subtitle": "The total area consumed by wildfires is recorded for each fire event, even if fires occur in the same location multiple times. The 2026 data is incomplete and was last updated 10 December 2026.",
     "url": "https://ourworldindata.org/grapher/share-of-the-total-land-area-burnt-by-wildfires-each-year",
     "availableTabs": [
       "Table",
       "WorldMap",
       "StackedBar"
+    ]
+  },
+  {
+    "slug": "share-of-total-imports-of-goods-that-comes-from-china",
+    "title": "Share of imports that come from China",
+    "subtitle": "The value of a country’s merchandise imports that come from China, expressed as a share of its total imports.",
+    "url": "https://ourworldindata.org/grapher/share-of-total-imports-of-goods-that-comes-from-china",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
     ]
   },
   {
@@ -11515,6 +12355,21 @@
     "title": "Share of women in parliament",
     "subtitle": "Percentage of seats in lower or single chamber of the legislature held by women.",
     "url": "https://ourworldindata.org/grapher/share-of-women-in-parliament",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
+    "slug": "share-of-women-in-parliament-ipu",
+    "title": "Share of women in parliament",
+    "subtitle": "Percentage of seats in lower or single chamber of the legislature held by women.",
+    "url": "https://ourworldindata.org/grapher/share-of-women-in-parliament-ipu",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -11636,6 +12491,17 @@
     ]
   },
   {
+    "slug": "share-population-mobile-phone",
+    "title": "Share of the population that owns a mobile phone",
+    "subtitle": "Share of the population that has a mobile phone device with at least one active SIM card for personal use.",
+    "url": "https://ourworldindata.org/grapher/share-population-mobile-phone",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "share-pray-frequently",
     "title": "Share of people who pray frequently",
     "subtitle": "The share of survey respondents who say they pray at least several times a week, apart from weddings and funerals.",
@@ -11729,6 +12595,18 @@
     ]
   },
   {
+    "slug": "share-with-mental-and-substance-disorders",
+    "title": "Share of population with mental health disorders",
+    "subtitle": "This includes depression, anxiety, bipolar disorder, eating disorders, and schizophrenia.",
+    "url": "https://ourworldindata.org/grapher/share-with-mental-and-substance-disorders",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "share-without-improved-sanitation",
     "title": "Share of population not using improved sanitation facilities",
     "subtitle": "If no improved sanitation facility is available, people might practice open defecation or use unimproved sanitation facilities.",
@@ -11785,6 +12663,17 @@
       "WorldMap",
       "LineChart",
       "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "solar-pv-cumulative-capacity",
+    "title": "Solar (photovoltaic) panels cumulative capacity",
+    "subtitle": "Cumulative capacity of solar panels (photovoltaics) in gigawatts (GW).",
+    "url": "https://ourworldindata.org/grapher/solar-pv-cumulative-capacity",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
     ]
   },
   {
@@ -12295,6 +13184,18 @@
     ]
   },
   {
+    "slug": "tomato-production",
+    "title": "Tomato production",
+    "subtitle": "Tomato production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/tomato-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "total-agricultural-land-use-per-person",
     "title": "Agricultural land use per person",
     "subtitle": "This dataset is showing estimates of the total agricultural land area – which is the combination of cropland and grazing land – per person. It is measured in hectares per person.",
@@ -12596,6 +13497,17 @@
     ]
   },
   {
+    "slug": "tsunami-deaths",
+    "title": "Deaths from tsunamis",
+    "subtitle": "Due to data availability, recent data will be more complete than older historical estimates.",
+    "url": "https://ourworldindata.org/grapher/tsunami-deaths",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "StackedBar"
+    ]
+  },
+  {
     "slug": "tuberculosis-case-detection-rate",
     "title": "Tuberculosis case detection rate",
     "subtitle": "Estimated share of tuberculosis cases in a country that were actually diagnosed and treated in national tuberculosis control programs. The WHO estimates the true number of cases based on a range of additional sources such as smaller-scale surveys, expert opinion and statistical modeling which gives them a correction factor that adjusts for underreporting.",
@@ -12684,6 +13596,18 @@
     "title": "Share of tuberculosis patients with HIV",
     "subtitle": "The estimated share of people with tuberculosis who also have HIV.",
     "url": "https://ourworldindata.org/grapher/tuberculosis-patients-with-hiv-share",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "under-5-mortality-rate-sdgs",
+    "title": "Child mortality rate",
+    "subtitle": "The probability that a newborn baby will die before reaching age five, if subject to age-specific mortality rates of the specified year. This indicator's Sustainable Development Goal target is 2.5 deaths per 100 live births.",
+    "url": "https://ourworldindata.org/grapher/under-5-mortality-rate-sdgs",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -12836,6 +13760,18 @@
     ]
   },
   {
+    "slug": "urban-area-long-term",
+    "title": "Urban area over the long-term",
+    "subtitle": "Estimated urban area by region or country, measured in square kilometers (km²) is calculated by dividing the total urban population of a country in a given year by the average urban densities in that country during the same year.",
+    "url": "https://ourworldindata.org/grapher/urban-area-long-term",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "urban-policies-population-dynamics",
     "title": "Urban policies that respond to population dynamics",
     "subtitle": "Countries that have national urban policies or regional development plans that respond to population dynamics, ensure balanced territorial development, and increase local fiscal space.",
@@ -12850,6 +13786,18 @@
     "title": "Number of people living in urban slum households",
     "subtitle": "A slum household is defined as a group of individuals living under the same roof lacking one or more of the following conditions: access to improved water and sanitation, sufficient living area, housing durability, and security of tenure.",
     "url": "https://ourworldindata.org/grapher/urban-pop-in-out-of-slums",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
+    "slug": "urban-population-share-2050",
+    "title": "Share of population living in urban areas projected to 2050",
+    "subtitle": "Share of the population living in urban and rural areas, combining UN estimates and projections with modelled historical data.",
+    "url": "https://ourworldindata.org/grapher/urban-population-share-2050",
     "availableTabs": [
       "Table",
       "WorldMap",
@@ -13171,6 +14119,18 @@
     ]
   },
   {
+    "slug": "wheat-production",
+    "title": "Wheat production",
+    "subtitle": "Wheat production is measured in tonnes.",
+    "url": "https://ourworldindata.org/grapher/wheat-production",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar"
+    ]
+  },
+  {
     "slug": "wheat-yields",
     "title": "Wheat yields",
     "subtitle": "Yields are measured in tonnes per hectare.",
@@ -13232,6 +14192,21 @@
     "title": "Women's Civil Liberties Index",
     "subtitle": "Data by V-Dem. Expert estimates of the extent to which women are free from forced labor, have property rights and access to the justice system, and enjoy freedom of movement. The index ranges from 0 to 1 (most rights).",
     "url": "https://ourworldindata.org/grapher/women-civil-liberties-index",
+    "availableTabs": [
+      "Table",
+      "WorldMap",
+      "LineChart",
+      "DiscreteBar",
+      "Dumbbell",
+      "SlopeChart",
+      "Marimekko"
+    ]
+  },
+  {
+    "slug": "women-civil-society-participation-index",
+    "title": "Women's Civil Society Participation Index",
+    "subtitle": "Data by V-Dem. Expert estimates of the extent to which women can discuss political issues, participate in civil society organizations, and are represented among journalists. The index ranges from 0 to 1 (most participatory).",
+    "url": "https://ourworldindata.org/grapher/women-civil-society-participation-index",
     "availableTabs": [
       "Table",
       "WorldMap",
